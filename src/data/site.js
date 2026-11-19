@@ -1,10 +1,31 @@
 export const siteContent = {
   brandName: "Raphaël Nussbaumer",
   mastheadHeading: "Hi, I'm Raphaël!",
-  mastheadTagline: "Explore my research on bird migration and web tools for birding!",
+  mastheadTagline: "Bird migration researcher and birder.",
   navItems: [
-    { label: "My research", targetId: "research" },
-    { label: "Webapps", targetId: "webapp" },
+    { label: "Research", href: "/research/" },
+    { label: "Zoziologie", href: "/zoziologie/" },
+  ],
+  // The two doors of the home page.
+  sections: [
+    {
+      id: "research",
+      title: "Research",
+      href: "/research/",
+      image: "/assets/previews/research-geolocator-explorer.png",
+      imageAlt: "Map of migratory bird tracks in GeoLocator Explorer",
+      text: "Papers, open-source tools and data, from weather radars to tiny geolocators.",
+      cta: "Explore",
+    },
+    {
+      id: "zoziologie",
+      title: "Zoziologie",
+      href: "/zoziologie/",
+      image: "/assets/previews/global-rare-bird.png",
+      imageAlt: "Map of rare bird sightings in Global Rare eBird",
+      text: "Free tools to plan trips, find rare birds and manage your sightings.",
+      cta: "Browse the apps",
+    },
   ],
   appsById: {
     "ornitho2ebird": {
@@ -140,59 +161,16 @@ export const siteContent = {
     "johnstottbirdingday",
     "thegreatnorth",
   ],
-  bmm: {
-    title: "My research",
+  webapps: {
+    title: "Zoziologie",
+    intro:
+      "As a passionate birder, I build web apps that make birding more efficient and fun.",
+    githubUrl: "https://github.com/Zoziologie",
+  },
+  research: {
+    title: "Research",
     instituteLabel: "Swiss Ornithological Institute",
     instituteUrl: "https://www.vogelwarte.ch/de/team/raphael-nussbaumer/",
-    intro:
-      "I am a researcher at the Swiss Ornithological Institute, working on bird migration with weather radar and geolocator-based methods.",
-    projects: [
-      {
-        id: "research-geolocator-explorer",
-        title: "GeoLocator Explorer",
-        url: "https://geopressure.org/GeoLocatorExplorer/",
-        image: "/assets/previews/research-geolocator-explorer.png",
-        previewImage: "/assets/previews/research-geolocator-explorer.png",
-        imageAlt: "GeoLocator Explorer preview",
-        description:
-          "A playful map visualizing tracks of migratory birds based on geolocator data.",
-      },
-      {
-        id: "research-geolocators-geopressure",
-        title: "Geolocators & GeoPressureR",
-        url: "https://geopressure.org/",
-        image: "/assets/previews/research-geolocators-geopressure.png",
-        previewImage: "/assets/previews/research-geolocators-geopressure.png",
-        imageAlt: "GeoPressureR preview",
-        description:
-          "Methods and tools around geolocator tracks and pressure-based modeling in the GeoPressureR ecosystem.",
-      },
-      {
-        id: "research-bird-migration-modeling",
-        title: "Bird Migration Modeling",
-        url: "https://birdmigrationmap.github.io/",
-        image: "/assets/previews/research-bird-migration-modeling.png",
-        previewImage: "/assets/previews/research-bird-migration-modeling.png",
-        imageAlt: "Bird Migration Map preview",
-        description:
-          "Quantifying spatio-temporal patterns of nocturnal bird migration using weather radar data.",
-      },
-      {
-        id: "research-kenya-bird-trends",
-        title: "Kenya Bird Trends",
-        url: "https://kenyabirdtrends.co.ke/",
-        image: "/assets/previews/research-kenya-bird-trends.png",
-        previewImage: "/assets/previews/research-kenya-bird-trends.png",
-        imageAlt: "Kenya Bird Trends preview",
-        description:
-          "Visualisation of the distribution changes of birds in Kenya between 1980s and 2010s.",
-      },
-    ],
-  },
-  webapps: {
-    title: "Webapps",
-    intro:
-      "As a passionate birder, I like building web apps to make birding more efficient and fun.",
   },
   footer: {
     heading: "Get in touch",

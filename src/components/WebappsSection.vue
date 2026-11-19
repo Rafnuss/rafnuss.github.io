@@ -1,18 +1,20 @@
 <template>
   <section id="webapp" class="page-section webapp">
     <div class="container">
-      <h2 class="page-section-heading text-center text-uppercase text-secondary mb-0">
-        {{ webapps.title }}
-      </h2>
-      <div class="divider-custom">
-        <div class="divider-custom-line"></div>
-        <div class="divider-custom-icon"><i class="fas fa-star"></i></div>
-        <div class="divider-custom-line"></div>
-      </div>
-      <p class="text-center lead webapp-intro">{{ webapps.intro }}</p>
-      <p v-if="webapps.subIntro" class="text-center webapp-subintro">{{ webapps.subIntro }}</p>
+      <template v-if="showHeading">
+        <h2 class="page-section-heading text-center text-uppercase text-secondary mb-0">
+          {{ webapps.title }}
+        </h2>
+        <div class="divider-custom">
+          <div class="divider-custom-line"></div>
+          <div class="divider-custom-icon"><i class="fas fa-star"></i></div>
+          <div class="divider-custom-line"></div>
+        </div>
+        <p class="text-center lead webapp-intro">{{ webapps.intro }}</p>
+        <p v-if="webapps.subIntro" class="text-center webapp-subintro">{{ webapps.subIntro }}</p>
+      </template>
 
-      <div class="webapp-block webapp-category-card">
+      <div class="webapp-block webapp-category-card" :class="{ 'mt-0': !showHeading }">
         <h3 class="webapp-subsection-title text-uppercase text-secondary">Top Apps</h3>
         <div class="row justify-content-center">
           <a
@@ -104,6 +106,10 @@ const props = defineProps({
   allAppsExtraIds: {
     type: Array,
     required: true,
+  },
+  showHeading: {
+    type: Boolean,
+    default: true,
   },
 });
 

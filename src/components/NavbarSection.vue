@@ -5,7 +5,7 @@
     :class="{ 'navbar-shrink': isNavbarShrunk }"
   >
     <div class="container">
-      <a class="navbar-brand" href="#page-top">{{ brandName }}</a>
+      <a class="navbar-brand" href="/">{{ brandName }}</a>
       <button
         class="navbar-toggler text-uppercase fw-bold bg-primary text-white rounded"
         type="button"
@@ -20,10 +20,12 @@
       </button>
       <div id="navbarResponsive" class="collapse navbar-collapse">
         <ul class="navbar-nav ms-auto">
-          <li v-for="item in navItems" :key="item.targetId" class="nav-item mx-0 mx-lg-1">
+          <li v-for="item in navItems" :key="item.href" class="nav-item mx-0 mx-lg-1">
             <a
               class="nav-link py-3 px-0 px-lg-3 rounded"
-              :href="`#${item.targetId}`"
+              :class="{ active: isActive(item) }"
+              :aria-current="isActive(item) ? 'page' : undefined"
+              :href="item.href"
               @click="emit('nav-link-click')"
             >
               {{ item.label }}
@@ -52,4 +54,6 @@ defineProps({
 });
 
 const emit = defineEmits(["nav-link-click"]);
+
+const isActive = (item) => window.location.pathname.startsWith(item.href);
 </script>

@@ -1,5 +1,4 @@
-import { createApp } from 'vue';
-import App from './App.vue';
+// Styles and fonts shared by every page.
 import '@fortawesome/fontawesome-free/css/all.min.css';
 import 'academicons/css/academicons.min.css';
 import '@fontsource/montserrat/latin-400.css';
@@ -15,5 +14,3 @@ import '@fontsource/lato/latin-700-italic.css';
 import '@fontsource/lato/latin-ext-400-italic.css';
 import '@fontsource/lato/latin-ext-700-italic.css';
 import './assets/styles.css';
-
-createApp(App).mount('#app');

@@ -3,6 +3,7 @@ import path from "node:path";
 import process from "node:process";
 import { chromium } from "playwright";
 
+import { projects } from "../../src/data/research/curation.js";
 import { siteContent } from "../../src/data/site.js";
 import { captureConfig } from "./apps.config.mjs";
 
@@ -38,12 +39,13 @@ function getCaptureTargets() {
       previewImage: app.previewImage,
     }));
 
-  const researchTargets = (siteContent.bmm?.projects ?? [])
-    .filter((project) => project.id && project.previewImage && project.url)
+  // Research projects are captured under the name of their image (research-<name>.png).
+  const researchTargets = projects
+    .filter((project) => project.image && project.url)
     .map((project) => ({
-      id: project.id,
+      id: path.basename(project.image, path.extname(project.image)),
       url: project.url,
-      previewImage: project.previewImage,
+      previewImage: project.image,
     }));
 
   return [...appTargets, ...researchTargets];
