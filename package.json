@@ -7,9 +7,13 @@
     "dev": "vite",
     "build": "vite build",
     "preview": "vite preview",
+    "research:publications": "node scripts/research/fetch-publications.mjs",
+    "research:bluesky": "node scripts/research/import-bluesky.mjs",
+    "research:x": "node scripts/research/import-x-archive.mjs",
     "check:links": "npm run build && linkinator ./dist --recurse --check-css --verbosity error --port 0",
     "capture:previews": "node scripts/capture/generate-previews.mjs",
-    "capture:previews:install": "playwright install chromium"
+    "capture:previews:install": "playwright install chromium",
+    "research:x-posts": "node scripts/research/x-posts-to-archive.mjs"
   },
   "dependencies": {
     "@fontsource/lato": "^5.2.7",

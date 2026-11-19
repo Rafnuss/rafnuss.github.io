@@ -1,0 +1,50 @@
+{
+  "id": "kenya-bird-trends-2024",
+  "doi": "10.1111/ddi.13935",
+  "status": "edited",
+  "date": "2024-12-09",
+  "sources": [
+    {
+      "platform": "x",
+      "url": "https://x.com/rafnuss/status/1866087785251156329",
+      "date": "2024-12-09"
+    }
+  ],
+  "links": [
+    {
+      "label": "Kenya Bird Trends",
+      "url": "https://kenyabirdtrends.co.ke",
+      "icon": "fa-solid fa-globe"
+    }
+  ],
+  "blocks": [
+    {
+      "text": "Excited to share [kenyabirdtrends.co.ke](https://kenyabirdtrends.co.ke) & associated paper! We used [@KenyaBirdMap](https://x.com/KenyaBirdMap) & [@Team_eBird](https://x.com/Team_eBird) data to assess the change in distribution range of 1 088 bird species. We found a range reduction among scavengers & migrants, while introduced birds expanded.",
+      "media": [
+        {
+          "type": "image",
+          "src": "/research/stories/kenya-bird-trends-2024/x-01.jpg",
+          "alt": "Kenya Bird Trends map of the African Palm Swift: grid squares where the species was lost, kept or gained",
+          "width": 1200,
+          "height": 676
+        },
+        {
+          "type": "image",
+          "src": "/research/stories/kenya-bird-trends-2024/x-02.jpg",
+          "alt": "Tree of Kenyan bird species coloured by change in range, with the ten largest range expansions and contractions",
+          "width": 1200,
+          "height": 690
+        },
+        {
+          "type": "image",
+          "src": "/research/stories/kenya-bird-trends-2024/x-03.jpg",
+          "alt": "Workflow: the historical atlas and recent eBird and Kenya Bird Map data are gridded and compared into a map of lost, kept and gained squares",
+          "width": 1200,
+          "height": 676
+        }
+      ],
+      "date": "2024-12-09",
+      "url": "https://x.com/rafnuss/status/1866087785251156329"
+    }
+  ]
+}

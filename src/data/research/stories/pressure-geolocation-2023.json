@@ -1,0 +1,125 @@
+{
+  "id": "pressure-geolocation-2023",
+  "doi": "10.1111/2041-210x.14043",
+  "status": "edited",
+  "date": "2023-01-10",
+  "sources": [
+    {
+      "platform": "x",
+      "url": "https://x.com/rafnuss/status/1612824260220788739",
+      "date": "2023-01-10"
+    }
+  ],
+  "links": [
+    {
+      "label": "GeoPressureTemplate",
+      "url": "https://github.com/GeoPressure/GeoPressureTemplate",
+      "icon": "fa-brands fa-github"
+    },
+    {
+      "label": "Video",
+      "url": "https://youtu.be/U7jAK9nZNQU",
+      "icon": "fa-brands fa-youtube"
+    }
+  ],
+  "blocks": [
+    {
+      "text": "How can we use atmospheric pressure to better geolocate small #birds? 🐦🌍\n\nExcited to see our paper \"Global positioning with animal-borne pressure sensors\" published!",
+      "media": [],
+      "date": "2023-01-10",
+      "url": "https://x.com/rafnuss/status/1612824260220788739"
+    },
+    {
+      "text": "With 70% of #bird species weighing <5 gr, light-weight #geolocators are still very relevant to study bird migration.",
+      "media": [
+        {
+          "type": "image",
+          "src": "/research/stories/pressure-geolocation-2023/x-01.jpg",
+          "alt": "Number of bird species by body weight: most are too light for satellite tags but can carry geolocators",
+          "width": 908,
+          "height": 542
+        }
+      ],
+      "date": "2023-01-10",
+      "url": "https://x.com/rafnuss/status/1612824262120976385"
+    },
+    {
+      "text": "The most common light weight trackers are light-level geolocators, which rely on the different timing of sunrise/sunset across the globe",
+      "media": [
+        {
+          "type": "video",
+          "src": "/research/stories/pressure-geolocation-2023/x-02.mp4",
+          "poster": "/research/stories/pressure-geolocation-2023/x-02.jpg",
+          "alt": "Animated world map of day and night through the year, the signal light-level geolocators rely on",
+          "width": 1280,
+          "height": 720
+        }
+      ],
+      "date": "2023-01-10",
+      "url": "https://x.com/rafnuss/status/1612824264637308934"
+    },
+    {
+      "text": "Atmospheric pressure also varies in space and time, but with much more complexity. It therefore provides a more unique signature at a given location.",
+      "media": [
+        {
+          "type": "video",
+          "src": "/research/stories/pressure-geolocation-2023/x-03.mp4",
+          "poster": "/research/stories/pressure-geolocation-2023/x-03.jpg",
+          "alt": "Animated world map of atmospheric pressure varying in space and time",
+          "width": 1280,
+          "height": 720
+        }
+      ],
+      "date": "2023-01-10",
+      "url": "https://x.com/rafnuss/status/1612870028554080271"
+    },
+    {
+      "text": "We match the pressure measurement of the #geolocator with a large reanalysis dataset of pressure (ERA5 from [@ECMWF](https://x.com/ECMWF) ) to construct a probability map of its position.",
+      "media": [
+        {
+          "type": "image",
+          "src": "/research/stories/pressure-geolocation-2023/x-04.jpg",
+          "alt": "Pressure measured by a geolocator matched with ERA5 reanalysis pressure, and the resulting map of the bird's likely position",
+          "width": 1191,
+          "height": 1200
+        }
+      ],
+      "date": "2023-01-10",
+      "url": "https://x.com/rafnuss/status/1612873806925946880"
+    },
+    {
+      "text": "These locations are 3x more precise than the ones determined with the light-level method.",
+      "media": [
+        {
+          "type": "image",
+          "src": "/research/stories/pressure-geolocation-2023/x-05.jpg",
+          "alt": "Distance from the equipment site to the most likely position for nine species: 42 km on average with pressure, 118 km with light",
+          "width": 1200,
+          "height": 636
+        }
+      ],
+      "date": "2023-01-10",
+      "url": "https://x.com/rafnuss/status/1612873810214019074"
+    },
+    {
+      "text": "You can apply this method to your data with the R package GeoPressureR [GeoPressureR](https://geopressure.org/GeoPressureR/)\n\nLearn more how to use it with the user manual [GeoPressureManual](https://geopressure.org/GeoPressureManual/) and kick start your project with [GeoPressureTemplate](https://github.com/GeoPressure/GeoPressureTemplate).",
+      "media": [
+        {
+          "type": "image",
+          "src": "/research/stories/pressure-geolocation-2023/x-06.jpg",
+          "alt": "Cover of the user manual 'Global positioning by atmospheric pressure', with a geolocator on a small bird",
+          "width": 914,
+          "height": 1200
+        }
+      ],
+      "date": "2023-01-10",
+      "url": "https://x.com/rafnuss/status/1612873812332187674"
+    },
+    {
+      "text": "Learn more with this video presentation: [youtu.be/U7jAK9nZNQU](https://youtu.be/U7jAK9nZNQU)\n\nThanks to a great team of co-authors [@mathieuGravey](https://x.com/mathieuGravey) @biobriedis [@FelixLiechti](https://x.com/FelixLiechti), the journal [@MethodsEcolEvol](https://x.com/MethodsEcolEvol) and host institute [@Vogelwarte_scie](https://x.com/Vogelwarte_scie), [@CornellBirds](https://x.com/CornellBirds).",
+      "media": [],
+      "date": "2023-01-10",
+      "url": "https://x.com/rafnuss/status/1612873815410745345"
+    }
+  ]
+}

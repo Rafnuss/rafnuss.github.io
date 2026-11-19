@@ -1,0 +1,92 @@
+{
+  "id": "woodland-kingfisher-2025",
+  "doi": "10.1098/rspb.2024.2633",
+  "status": "imported",
+  "date": "2025-01-22",
+  "sources": [
+    {
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/rafnuss.bsky.social/post/3lgdf55rbpk2j",
+      "date": "2025-01-22"
+    },
+    {
+      "platform": "x",
+      "url": "https://x.com/rafnuss/status/1882042126613303584",
+      "date": "2025-01-22"
+    }
+  ],
+  "links": [],
+  "blocks": [
+    {
+      "text": "📢 New paper alert! Dive into the fascinating migration of the Woodland Kingfisher within Africa! 🌍✨\n\nBig congratulations to Yann Rime and Dayo on this outstanding work! 👏!",
+      "media": [
+        {
+          "type": "video",
+          "src": "/research/stories/woodland-kingfisher-2025/bsky-01.mp4",
+          "poster": "/research/stories/woodland-kingfisher-2025/bsky-01.jpg",
+          "alt": "",
+          "width": 700,
+          "height": 700
+        }
+      ],
+      "date": "2025-01-22",
+      "url": "https://bsky.app/profile/rafnuss.bsky.social/post/3lgdf55rbpk2j"
+    },
+    {
+      "text": "Pressure-based geolocation pinpointed Woodland Kingfishers’ non-breeding site to ~50 km in South Sudan. Remarkably, all 4 birds (including one tracked across 2 years) stayed in the same region! 📈📍",
+      "media": [
+        {
+          "type": "image",
+          "src": "/research/stories/woodland-kingfisher-2025/bsky-02.jpg",
+          "alt": "",
+          "width": 1204,
+          "height": 836
+        }
+      ],
+      "date": "2025-01-22",
+      "url": "https://bsky.app/profile/rafnuss.bsky.social/post/3lgdf55rli22j"
+    },
+    {
+      "text": "Our study reveals that our Woodland Kingfishers migrated to a non-breeding site with a habitat similar to the breeding site, matching conditions like rainfall, vegetation greenness and temperature. 🌧️🌱🌡️",
+      "media": [
+        {
+          "type": "image",
+          "src": "/research/stories/woodland-kingfisher-2025/bsky-03.jpg",
+          "alt": "",
+          "width": 1246,
+          "height": 1594
+        }
+      ],
+      "date": "2025-01-22",
+      "url": "https://bsky.app/profile/rafnuss.bsky.social/post/3lgdf5aqkk22j"
+    },
+    {
+      "text": "While crossing the Congo Basin forest, Woodland Kingfishers fly higher and longer, with extended stopovers before or after - a behavior resembling barrier crossing! 🌳✈️",
+      "media": [
+        {
+          "type": "image",
+          "src": "/research/stories/woodland-kingfisher-2025/bsky-04.jpg",
+          "alt": "",
+          "width": 1800,
+          "height": 1212
+        }
+      ],
+      "date": "2025-01-22",
+      "url": "https://bsky.app/profile/rafnuss.bsky.social/post/3lgdf5cu3oc2j"
+    },
+    {
+      "text": "By analyzing total stopover duration, we identified key areas of stopover use.\nThe figure also includes random trajectory simulations, highlighting the range of possible migration routes. 📍✨ 🎯",
+      "media": [
+        {
+          "type": "image",
+          "src": "/research/stories/woodland-kingfisher-2025/bsky-05.jpg",
+          "alt": "",
+          "width": 1800,
+          "height": 1212
+        }
+      ],
+      "date": "2025-01-22",
+      "url": "https://bsky.app/profile/rafnuss.bsky.social/post/3lgdf5fb5ik2j"
+    }
+  ]
+}

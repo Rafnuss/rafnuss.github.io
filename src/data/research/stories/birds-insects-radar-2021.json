@@ -1,0 +1,87 @@
+{
+  "id": "birds-insects-radar-2021",
+  "doi": "10.3390/rs13101989",
+  "status": "edited",
+  "date": "2021-05-28",
+  "sources": [
+    {
+      "platform": "x",
+      "url": "https://x.com/rafnuss/status/1398186567685058560",
+      "date": "2021-05-28"
+    }
+  ],
+  "links": [
+    {
+      "label": "Bird Migration Map",
+      "url": "https://birdmigrationmap.github.io/",
+      "icon": "fa-solid fa-globe"
+    }
+  ],
+  "blocks": [
+    {
+      "text": "Happy to share our new paper out in [@RemoteSens_MDPI](https://x.com/RemoteSens_MDPI) outlining a novel methodology to separate #birds from insects in weather #radar data.\nCo-authored with [@baptischmi](https://x.com/baptischmi), [@silke_bauer](https://x.com/silke_bauer) & [@FelixLiechti](https://x.com/FelixLiechti)",
+      "media": [
+        {
+          "type": "image",
+          "src": "/research/stories/birds-insects-radar-2021/x-01.jpg",
+          "alt": "Graphical abstract: a two-component Gaussian mixture of airspeed and radial velocity standard deviation separates birds from insects in weather radar data",
+          "width": 1200,
+          "height": 674
+        }
+      ],
+      "date": "2021-05-28",
+      "url": "https://x.com/rafnuss/status/1398186567685058560"
+    },
+    {
+      "text": "Part 1/3: Introduction and background",
+      "media": [
+        {
+          "type": "video",
+          "src": "/research/stories/birds-insects-radar-2021/x-02.mp4",
+          "poster": "/research/stories/birds-insects-radar-2021/x-02.jpg",
+          "alt": "Animation: weather radars are used to count birds in the air",
+          "width": 1280,
+          "height": 720
+        }
+      ],
+      "date": "2021-05-28",
+      "url": "https://x.com/rafnuss/status/1398186590015528965"
+    },
+    {
+      "text": "Part 2/3: Groundspeed, airspeed and radial velocity standard deviation.",
+      "media": [
+        {
+          "type": "video",
+          "src": "/research/stories/birds-insects-radar-2021/x-03.mp4",
+          "poster": "/research/stories/birds-insects-radar-2021/x-03.jpg",
+          "alt": "Animation: groundspeed and airspeed distributions of birds and insects",
+          "width": 1280,
+          "height": 720
+        }
+      ],
+      "date": "2021-05-28",
+      "url": "https://x.com/rafnuss/status/1398186643799031810"
+    },
+    {
+      "text": "Part 3/3: The novel method and results",
+      "media": [
+        {
+          "type": "video",
+          "src": "/research/stories/birds-insects-radar-2021/x-04.mp4",
+          "poster": "/research/stories/birds-insects-radar-2021/x-04.jpg",
+          "alt": "Animation: a Gaussian mixture model fitted to airspeed and radial velocity standard deviation",
+          "width": 1280,
+          "height": 720
+        }
+      ],
+      "date": "2021-05-28",
+      "url": "https://x.com/rafnuss/status/1398186666431496195"
+    },
+    {
+      "text": "Find out more: 🌐 [birdmigrationmap.github.io](https://birdmigrationmap.github.io/)\nWith support from @globam_net and [@Vogelwarte_scie](https://x.com/Vogelwarte_scie)",
+      "media": [],
+      "date": "2021-05-28",
+      "url": "https://x.com/rafnuss/status/1398186668381908992"
+    }
+  ]
+}

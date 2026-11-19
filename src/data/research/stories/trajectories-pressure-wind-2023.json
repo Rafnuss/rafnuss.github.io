@@ -1,0 +1,107 @@
+{
+  "id": "trajectories-pressure-wind-2023",
+  "doi": "10.1111/2041-210x.14082",
+  "status": "edited",
+  "date": "2023-03-15",
+  "sources": [
+    {
+      "platform": "x",
+      "url": "https://x.com/rafnuss/status/1636035120493731840",
+      "date": "2023-03-15"
+    }
+  ],
+  "links": [],
+  "blocks": [
+    {
+      "text": "I am thrilled to present a new method to reconstruct the full migratory trajectory of birds from pressure sensors and wind data! 🦅🐦🌍",
+      "media": [
+        {
+          "type": "video",
+          "src": "/research/stories/trajectories-pressure-wind-2023/x-01.mp4",
+          "poster": "/research/stories/trajectories-pressure-wind-2023/x-01.jpg",
+          "alt": "Animated map of a bird's possible trajectories from Europe to West Africa, modelled from pressure and wind data",
+          "width": 528,
+          "height": 976
+        }
+      ],
+      "date": "2023-03-15",
+      "url": "https://x.com/rafnuss/status/1636035120493731840"
+    },
+    {
+      "text": "🎲 Can you match each trajectory with its species?\n🏆 Find the answers in the #OpenAccess paper!",
+      "media": [
+        {
+          "type": "image",
+          "src": "/research/stories/trajectories-pressure-wind-2023/x-02.jpg",
+          "alt": "Migration trajectories of Ring Ouzel, Wryneck, Tawny Pipit, Hoopoe and Great Reed Warbler between Europe and Africa",
+          "width": 1200,
+          "height": 792
+        }
+      ],
+      "date": "2023-03-15",
+      "url": "https://x.com/rafnuss/status/1636035180782661635"
+    },
+    {
+      "text": "A few weeks ago, I shared a method to determine the positions of small birds equipped with pressure sensors: [Global positioning with animal-borne pressure sensors](/research/#pressure-geolocation-2023).\nAdditional modeling is needed to account for realistic flight distances between each of these static positions.",
+      "media": [
+        {
+          "type": "image",
+          "src": "/research/stories/trajectories-pressure-wind-2023/x-03.jpg",
+          "alt": "Pressure likelihood maps of a bird's position for successive stopovers in August, with the light-based estimate as yellow contours",
+          "width": 1200,
+          "height": 554
+        }
+      ],
+      "date": "2023-03-15",
+      "url": "https://x.com/rafnuss/status/1636035183961858053"
+    },
+    {
+      "text": "We integrate both the static position and the likely flight transition to model the trajectory with a Hidden Markov Model (HMM).\nThe main strength of our approach is to prune efficiently the HMM allowing to model the full trajectory directly and rapidly.",
+      "media": [
+        {
+          "type": "image",
+          "src": "/research/stories/trajectories-pressure-wind-2023/x-04.jpg",
+          "alt": "Diagram of the hidden Markov model: possible positions at each stopover linked by flights limited by groundspeed and airspeed",
+          "width": 1200,
+          "height": 462
+        }
+      ],
+      "date": "2023-03-15",
+      "url": "https://x.com/rafnuss/status/1636035187095076867"
+    },
+    {
+      "text": "A key novelty is to account for the spatio-temporal variation of wind using fine-scale hourly and altitude-specific wind data.\n\nOur results show that wind both drastically accelerates migration (18LX) but also creates drift, shaping the migration route (18IC)",
+      "media": [
+        {
+          "type": "image",
+          "src": "/research/stories/trajectories-pressure-wind-2023/x-05.jpg",
+          "alt": "Trajectories of two birds (18LX and 18IC) with wind arrows: tailwind speeds up the longest flight and crosswind causes drift",
+          "width": 1200,
+          "height": 1094
+        }
+      ],
+      "date": "2023-03-15",
+      "url": "https://x.com/rafnuss/status/1636035189561344006"
+    },
+    {
+      "text": "You can apply this method to your data with the R package GeoPressureR [GeoPressureR](https://geopressure.org/GeoPressureR/)\n\nLearn more how to use it with the user manual [GeoPressureManual](https://geopressure.org/GeoPressureManual/).",
+      "media": [
+        {
+          "type": "image",
+          "src": "/research/stories/trajectories-pressure-wind-2023/x-06.jpg",
+          "alt": "Cover of the user manual 'Global positioning by atmospheric pressure', with a geolocator on a small bird",
+          "width": 914,
+          "height": 1200
+        }
+      ],
+      "date": "2023-03-15",
+      "url": "https://x.com/rafnuss/status/1636035195634610176"
+    },
+    {
+      "text": "Thanks to a great team of co-authors [@mathieuGravey](https://x.com/mathieuGravey), @biobriedis, [@FelixLiechti](https://x.com/FelixLiechti), and Dan Sheldon, the journal [@MethodsEcolEvol](https://x.com/MethodsEcolEvol) and host institute [@Vogelwarte_scie](https://x.com/Vogelwarte_scie), [@CornellBirds](https://x.com/CornellBirds).",
+      "media": [],
+      "date": "2023-03-15",
+      "url": "https://x.com/rafnuss/status/1636035197526212610"
+    }
+  ]
+}

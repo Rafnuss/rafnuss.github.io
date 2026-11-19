@@ -1,0 +1,76 @@
+{
+  "id": "wind-energy-2026",
+  "doi": "10.1038/s41893-026-01853-4",
+  "status": "imported",
+  "date": "2026-11-08",
+  "sources": [
+    {
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/rafnuss.bsky.social/post/3mzta4pmack27",
+      "date": "2026-11-08"
+    }
+  ],
+  "links": [],
+  "blocks": [
+    {
+      "text": "In June we published a paper with S. Bauer, [@judyshamounb.bsky.social](https://bsky.app/profile/did:plc:uhz3el7l5bvsqvur45mthwuv), D. Rojas Tito and A. Farnsworth in [@natsustain.nature.com](https://bsky.app/profile/did:plc:am6moyvoqczhxtpntlesbhgm).\n\nShort version: can we protect nocturnal migrants from wind turbines without giving up much energy?",
+      "media": [
+        {
+          "type": "video",
+          "src": "/research/stories/wind-energy-2026/bsky-01.mp4",
+          "poster": "/research/stories/wind-energy-2026/bsky-01.jpg",
+          "alt": "",
+          "width": 1280,
+          "height": 720
+        }
+      ],
+      "date": "2026-11-08",
+      "url": "https://bsky.app/profile/rafnuss.bsky.social/post/3mzta4pmack27"
+    },
+    {
+      "text": "To test it, we combined 37 weather radars, ERA5 wind and a database of 42,000 turbines.\nIn 2018, 114 million nocturnal migrants were potentially at risk, for 718 peta joule of potential wind energy.\nNote that \"at risk\" means flying through the rotor area of turning blades.",
+      "media": [
+        {
+          "type": "video",
+          "src": "/research/stories/wind-energy-2026/bsky-02.mp4",
+          "poster": "/research/stories/wind-energy-2026/bsky-02.jpg",
+          "alt": "",
+          "width": 1280,
+          "height": 818
+        }
+      ],
+      "date": "2026-11-08",
+      "url": "https://bsky.app/profile/rafnuss.bsky.social/post/3mzta4pzsus27"
+    },
+    {
+      "text": "With this dataset we can ask our question: How much energy do we lose to avoid 50% or 90% of the birds at risk?\nWe compared 3 ways to stop turbines: (1) fixed dates, (2) when bird flow exceeds a threshold, (3) when the most birds are saved per unit of energy lost.",
+      "media": [
+        {
+          "type": "video",
+          "src": "/research/stories/wind-energy-2026/bsky-03.mp4",
+          "poster": "/research/stories/wind-energy-2026/bsky-03.jpg",
+          "alt": "",
+          "width": 1280,
+          "height": 720
+        }
+      ],
+      "date": "2026-11-08",
+      "url": "https://bsky.app/profile/rafnuss.bsky.social/post/3mzta4pztu227"
+    },
+    {
+      "text": "Across both targets, the third approach (birds/energy unit) was most efficient, avoiding 90% of birds at risk for less than 10% energy lost. Caveats: the last two approaches require bird data or forecasts, and we cover one year only.",
+      "media": [
+        {
+          "type": "video",
+          "src": "/research/stories/wind-energy-2026/bsky-04.mp4",
+          "poster": "/research/stories/wind-energy-2026/bsky-04.jpg",
+          "alt": "",
+          "width": 1280,
+          "height": 720
+        }
+      ],
+      "date": "2026-11-08",
+      "url": "https://bsky.app/profile/rafnuss.bsky.social/post/3mzta4pzutc27"
+    }
+  ]
+}

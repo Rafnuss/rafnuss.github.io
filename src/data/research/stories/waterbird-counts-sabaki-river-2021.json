@@ -1,0 +1,28 @@
+{
+  "id": "waterbird-counts-sabaki-river-2021",
+  "doi": "10.15468/9hs9vv",
+  "status": "edited",
+  "date": "2021-01-20",
+  "sources": [
+    {
+      "platform": "x",
+      "url": "https://x.com/rafnuss/status/1351928849974652932",
+      "date": "2021-01-20"
+    }
+  ],
+  "links": [
+    {
+      "label": "Website",
+      "url": "https://a-rocha-kenya.github.io/Waterbird-counts-Sabaki-Mida/",
+      "icon": "fa-solid fa-globe"
+    }
+  ],
+  "blocks": [
+    {
+      "text": "Finally online! My first #GBIF dataset\nCheck out [a-rocha-kenya.github.io/Waterbird-counts-Sabaki-Mida](https://a-rocha-kenya.github.io/Waterbird-counts-Sabaki-Mida/)",
+      "media": [],
+      "date": "2021-01-20",
+      "url": "https://x.com/rafnuss/status/1351928849974652932"
+    }
+  ]
+}

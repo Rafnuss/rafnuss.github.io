@@ -1,0 +1,83 @@
+{
+  "id": "magnetic-geolocation-2026",
+  "doi": "10.1111/2041-210x.70355",
+  "status": "imported",
+  "date": "2026-07-22",
+  "sources": [
+    {
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/rafnuss.bsky.social/post/3mr7umkmuuk2q",
+      "date": "2026-07-22"
+    }
+  ],
+  "links": [
+    {
+      "label": "GeoMagR",
+      "url": "https://geopressure.org/GeoMagR/"
+    }
+  ],
+  "blocks": [
+    {
+      "text": "Can a tiny magnetic sensor help geolocate migratory birds? 🧭\n\nEarth’s magnetic field varies across the globe in both intensity and inclination.\n\nWe asked whether those spatial patterns can turn magnetometer data from lightweight tags into location estimates.",
+      "media": [
+        {
+          "type": "image",
+          "src": "/research/stories/magnetic-geolocation-2026/bsky-01.jpg",
+          "alt": "",
+          "width": 972,
+          "height": 744
+        }
+      ],
+      "date": "2026-07-22",
+      "url": "https://bsky.app/profile/rafnuss.bsky.social/post/3mr7umkmuuk2q"
+    },
+    {
+      "text": "Our workflow turns raw 3-axis magnetic measurements into spatial likelihood maps:\n\n1. compensate for tag tilt using acceleration\n2. calibrate magnetic distortions\n3. extract magnetic intensity + inclination timeseries\n4. compare them with the World Magnetic Model",
+      "media": [
+        {
+          "type": "image",
+          "src": "/research/stories/magnetic-geolocation-2026/bsky-02.jpg",
+          "alt": "",
+          "width": 1800,
+          "height": 2240
+        }
+      ],
+      "date": "2026-07-22",
+      "url": "https://bsky.app/profile/rafnuss.bsky.social/post/3mr7umr54wk2q"
+    },
+    {
+      "text": "We validated this approach across 1,546 stationary periods from 55 tags and five species, magnetic geolocation typically located latitude within ~135 km (IQR: 67–267 km), an estimate simular to light estimation along longitude.",
+      "media": [
+        {
+          "type": "image",
+          "src": "/research/stories/magnetic-geolocation-2026/bsky-03.jpg",
+          "alt": "",
+          "width": 1800,
+          "height": 2150
+        }
+      ],
+      "date": "2026-07-22",
+      "url": "https://bsky.app/profile/rafnuss.bsky.social/post/3mr7uncum4c2q"
+    },
+    {
+      "text": "Magnetic data mainly constrain latitude; light-level geolocation is much stronger for longitude. Combining both therefore produces much more credible migration trajectories—shown here for an Alpine Swift and a European Bee-eater.",
+      "media": [
+        {
+          "type": "image",
+          "src": "/research/stories/magnetic-geolocation-2026/bsky-04.jpg",
+          "alt": "",
+          "width": 1800,
+          "height": 1896
+        }
+      ],
+      "date": "2026-07-22",
+      "url": "https://bsky.app/profile/rafnuss.bsky.social/post/3mr7unyuki22q"
+    },
+    {
+      "text": "R Package: [geopressure.org/GeoMagR/](https://geopressure.org/GeoMagR/)\n\nCo-authors: [@pauldufour80.bsky.social](https://bsky.app/profile/did:plc:5x6xdbbyvttxwctbb3tvp623) [@barbarahelm.bsky.social](https://bsky.app/profile/did:plc:fm7sc3jockwq4ncwibprcfsd) [@pcapi.bsky.social](https://bsky.app/profile/did:plc:luktncaklwyl2bmiaq6cjd7c), ...",
+      "media": [],
+      "date": "2026-07-22",
+      "url": "https://bsky.app/profile/rafnuss.bsky.social/post/3mr7uost7js2q"
+    }
+  ]
+}

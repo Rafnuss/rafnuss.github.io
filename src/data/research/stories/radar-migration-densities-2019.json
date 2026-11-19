@@ -1,0 +1,42 @@
+{
+  "id": "radar-migration-densities-2019",
+  "doi": "10.3390/rs11192233",
+  "status": "edited",
+  "date": "2019-09-25",
+  "sources": [
+    {
+      "platform": "x",
+      "url": "https://x.com/rafnuss/status/1176952846836781057",
+      "date": "2019-09-25"
+    },
+    {
+      "platform": "x",
+      "url": "https://x.com/rafnuss/status/1179789585859186689",
+      "date": "2019-10-03"
+    }
+  ],
+  "links": [
+    {
+      "label": "Bird Migration Map",
+      "url": "https://birdmigrationmap.github.io/",
+      "icon": "fa-solid fa-globe"
+    }
+  ],
+  "blocks": [
+    {
+      "text": "How many #birds migrate over Europe?\nIn this new paper in [@RemoteSens_MDPI](https://x.com/RemoteSens_MDPI), we estimate that over 120 million birds were flying simultaneously!\nPlay around on [birdmigrationmap.github.io](https://birdmigrationmap.github.io/)",
+      "media": [
+        {
+          "type": "video",
+          "src": "/research/stories/radar-migration-densities-2019/x-01.mp4",
+          "poster": "/research/stories/radar-migration-densities-2019/x-01.jpg",
+          "alt": "Animated map of nocturnal bird densities over Europe from weather radars, with the number of birds in flight",
+          "width": 800,
+          "height": 532
+        }
+      ],
+      "date": "2019-09-25",
+      "url": "https://x.com/rafnuss/status/1176952846836781057"
+    }
+  ]
+}

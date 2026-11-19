@@ -1,0 +1,73 @@
+{
+  "id": "bird-migration-model-2021",
+  "doi": "10.1098/rsif.2021.0194",
+  "status": "edited",
+  "date": "2021-06-24",
+  "sources": [
+    {
+      "platform": "x",
+      "url": "https://x.com/rafnuss/status/1407959992397754374",
+      "date": "2021-06-24"
+    }
+  ],
+  "links": [
+    {
+      "label": "Bird Migration Map",
+      "url": "https://birdmigrationmap.github.io/",
+      "icon": "fa-solid fa-globe"
+    }
+  ],
+  "blocks": [
+    {
+      "text": "This is quite a special paper for me as it combines elements from my MSc in #hydrology, my PhD in #geostat and my passion for finding migrant #birds on the ground!\n\npublished in [@RSocPublishing](https://x.com/RSocPublishing) in #openaccess\n\nBackground",
+      "media": [
+        {
+          "type": "video",
+          "src": "/research/stories/bird-migration-model-2021/x-01.mp4",
+          "poster": "/research/stories/bird-migration-model-2021/x-01.jpg",
+          "alt": "Animation: weather radars measure the number and speed of birds migrating at night",
+          "width": 1280,
+          "height": 720
+        }
+      ],
+      "date": "2021-06-24",
+      "url": "https://x.com/rafnuss/status/1407959992397754374"
+    },
+    {
+      "text": "Methodology\n\nInteractive map at [birdmigrationmap.github.io](https://birdmigrationmap.github.io/) and made with [@Mapbox](https://x.com/Mapbox).",
+      "media": [
+        {
+          "type": "video",
+          "src": "/research/stories/bird-migration-model-2021/x-02.mp4",
+          "poster": "/research/stories/bird-migration-model-2021/x-02.jpg",
+          "alt": "Animation of the method: a simulated flow of birds is compared with weather radar data at each time step",
+          "width": 1280,
+          "height": 720
+        }
+      ],
+      "date": "2021-06-24",
+      "url": "https://x.com/rafnuss/status/1407960044625334273"
+    },
+    {
+      "text": "Results",
+      "media": [
+        {
+          "type": "video",
+          "src": "/research/stories/bird-migration-model-2021/x-03.mp4",
+          "poster": "/research/stories/bird-migration-model-2021/x-03.jpg",
+          "alt": "Animated maps of take-off, bird density and landing over Western Europe on 6–9 April 2018",
+          "width": 1280,
+          "height": 720
+        }
+      ],
+      "date": "2021-06-24",
+      "url": "https://x.com/rafnuss/status/1407972249316081669"
+    },
+    {
+      "text": "🧑‍🔬 Co-authored with [@silke_bauer](https://x.com/silke_bauer), Lionel Benoit, @GMariethoz , [@FelixLiechti](https://x.com/FelixLiechti) & [@baptischmi](https://x.com/baptischmi)\n\nWith the support from [@Vogelwarte_scie](https://x.com/Vogelwarte_scie) and @globam_net\n\nWant to know more? 🌍 [birdmigrationmap.github.io](https://birdmigrationmap.github.io/)",
+      "media": [],
+      "date": "2021-06-24",
+      "url": "https://x.com/rafnuss/status/1407973321711443969"
+    }
+  ]
+}
