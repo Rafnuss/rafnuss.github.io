@@ -7,7 +7,7 @@
         <div v-for="project in projects" :key="project.id" class="col-md-6 col-xl-4">
           <article class="project-card h-100">
             <a :href="project.url" class="project-image-link" :aria-label="`Open ${project.site}`">
-              <img :src="project.image" :alt="project.imageAlt ?? `${project.site} website`" class="project-image" loading="lazy" />
+              <img :src="project.image" :alt="project.imageAlt ?? `${project.site} website`" class="project-image" :title="project.imageCredit" loading="lazy" />
               <span class="project-visit">Visit website <i class="fas fa-arrow-up-right-from-square ms-1"></i></span>
             </a>
             <div class="project-body">

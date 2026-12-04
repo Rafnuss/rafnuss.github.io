@@ -28,7 +28,7 @@ export const projects = [
     site: "GeoPressure",
     url: "https://geopressure.org/",
     image: "/research/projects/tracking.jpg",
-    imageAlt: "A Ring Ouzel's migration track flown in 3D over the Gulf of Lion, from GeoLocator Explorer",
+    imageAlt: "World map of the migration tracks of small birds in the open Master GeoLocator Data Package, from the Americas to Africa, Europe and Asia",
     description:
       "Open-source tools to reconstruct the migration of small birds from multi-sensor geolocators.",
     links: [
@@ -55,7 +55,8 @@ export const projects = [
     site: "Bird Migration Map",
     url: "https://birdmigrationmap.github.io/",
     image: "/research/projects/radars.jpg",
-    imageAlt: "Illustration of a weather radar scanning birds migrating at night",
+    imageAlt: "AI-generated illustration: flocks of migrating birds over a weather radar dome on a hilltop at dusk",
+    imageCredit: "AI-generated image (Google Gemini)",
     description:
       "Spatio-temporal maps of birds flying at night, built from the networks of weather radars across Europe and the US.",
     publications: [

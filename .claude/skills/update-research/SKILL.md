@@ -86,7 +86,7 @@ Decide each item; ask Raphaël when it is a matter of taste (marked ❓).
    matter. Add the work's id to a project's `publications` only when the project's screenshot is
    a fitting thumbnail for it (step 6); data packages are caught by `match`. A new project needs
    `id`, `topic`, `site` (website name), `url`, `image` (a 2:1 picture that shows the science, not a website
-   screenshot, in `public/research/projects/`) with `imageAlt`, `description` and optional `links`. ❓ Ask before adding one.
+   screenshot, in `public/research/projects/`; keep the subject in the middle 75% of the width, since the 16:9 card and the 3:2 list thumbnails crop the sides) with `imageAlt` (and `imageCredit` for a licensed photo), `description` and optional `links`. ❓ Ask before adding one.
 5. **Highlight.** ❓ Ask whether to star it (`featured`). Highlighted works get a star badge and
    a tinted row, and show under the "Highlight" filter; keep the list short (about 4–8).
 6. **Thumbnail.** Every row shows an image, chosen in this order:

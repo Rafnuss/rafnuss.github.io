@@ -166,7 +166,9 @@ function imageOf(work, story) {
   const cover = coverOf(story);
   if (cover) return { ...cover, kind: "figure" };
   const project = projectsOf(work)[0];
-  return project?.image ? { src: project.image, alt: project.imageAlt ?? "", kind: "figure" } : null;
+  return project?.image
+    ? { src: project.image, alt: project.imageAlt ?? "", credit: project.imageCredit, kind: "figure" }
+    : null;
 }
 
 /** First image (or video poster) of a story. */
