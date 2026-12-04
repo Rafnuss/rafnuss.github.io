@@ -72,7 +72,9 @@ const talkWorks = talks.map((talk) => {
 });
 
 function buildWorks() {
-  const all = [...data.works, ...talkWorks]
+  // A talk can also reach ORCID/OpenAlex (its ResearchGate DOI): the talks.js entry wins.
+  const talkIds = new Set(talkWorks.map((talk) => talk.id));
+  const all = [...data.works.filter((work) => !talkIds.has(work.id)), ...talkWorks]
     .filter((work) => !isHidden(work))
     .sort((a, b) => (b.date ?? "").localeCompare(a.date ?? ""));
   const preprintOf = new Map(all.filter((w) => w.preprintOf).map((w) => [w.preprintOf, w]));

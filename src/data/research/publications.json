@@ -1,11 +1,166 @@
 {
-  "generated": "2026-11-19",
+  "generated": "2026-12-03",
   "sources": [
     "OpenAlex",
     "ORCID"
   ],
   "orcid": "0000-0002-8185-1020",
   "works": [
+    {
+      "id": "10.5281/zenodo.24731944",
+      "doi": "10.5281/zenodo.24731944",
+      "openalex": "W7242306455",
+      "title": "Small birds, Big dataset: unlocking large-scale insights into bird migration through standardised multi-sensor geolocator data and workflows",
+      "authors": [
+        "Raphaël Nussbaumer"
+      ],
+      "position": 1,
+      "date": "2026-12-01",
+      "year": 2026,
+      "venue": "Zenodo",
+      "type": "preprint",
+      "volume": null,
+      "pages": null,
+      "openAccess": true,
+      "url": "https://doi.org/10.5281/zenodo.24731944",
+      "oaUrl": "https://doi.org/10.5281/zenodo.24731944",
+      "citations": 0,
+      "abstract": "Slides of the talk Small birds, Big dataset: unlocking large-scale insights into bird migration through standardised multi-sensor geolocator data and workflows, XXIX International Ornithological Congress (IOC 2026), Mrida, Mexico, symposium Frontiers in Ornithology: Emerging Methods and Technologies. Files: IOC2026.pptx (the deck with animations and videos), IOC2026_slides.pdf (one page per slide, final state), IOC2026_source.zip (scripts, slide description, assets, input data and final figures to rebuild the deck; see README_reproduce.md inside)."
+    },
+    {
+      "id": "10.64898/2026.11.26.769459",
+      "doi": "10.64898/2026.11.26.769459",
+      "openalex": "W7241590451",
+      "title": "Vertical in-flight wind selectivity enables substantial energy savings in a migratory bird",
+      "authors": [
+        "Ance Priedniece",
+        "Viesturs Vīgants",
+        "Oskars Keišs",
+        "Ivo Dinsbergs",
+        "Māris Jaunzemis",
+        "Valts Jaunzemis",
+        "Elza Marija Zacmane",
+        "Raphaël Nussbaumer",
+        "Martins Briedis"
+      ],
+      "position": 8,
+      "date": "2026-11-30",
+      "year": 2026,
+      "venue": "bioRxiv",
+      "type": "preprint",
+      "volume": null,
+      "pages": null,
+      "openAccess": true,
+      "url": "https://doi.org/10.64898/2026.11.26.769459",
+      "oaUrl": "https://doi.org/10.64898/2026.11.26.769459",
+      "citations": 0,
+      "abstract": "Birds are known to change altitude during long migratory flights, yet drivers and benefits of this behaviour remain poorly understood. Here, we use 113 long-distance flights from 30 multi-sensor geolocator-tracked Common Starlings Sturnus vulgaris to test whether altitude changes are associated with vertical wind heterogeneity and reflect selective use of winds to reduce energy costs. Birds adjusted altitude in response to vertical wind structure, exhibiting high wind selectivity under headwinds and strong vertical wind heterogeneity, but showed low selectivity under tailwinds or uniform wind conditions. High wind selectivity substantially reduced flight costs, allowing birds to save >20% of flight costs during autumn migration compared to simulated altitude use, whereas low selectivity incurred no additional costs during spring migration dominated by tailwinds. Our findings reveal that a small passerine migrant actively navigates the aeroscape to reduce metabolic flight costs, highlighting a behavioural mechanism with broad implications for migratory performance and survival."
+    },
+    {
+      "id": "10.5281/zenodo.24538320",
+      "doi": "10.5281/zenodo.24538320",
+      "openalex": "W7239881078",
+      "title": "Supplementary material for \"Vertical in-flight wind selectivity enables substantial energy savings in a migratory bird\"",
+      "authors": [
+        "Ance Priedniece",
+        "Viesturs Vīgants",
+        "Oskars Keišs",
+        "Ivo Dinsbergs",
+        "Māris Jaunzemis",
+        "Valts Jaunzemis",
+        "Elza Marija Zacmane",
+        "Raphaël Nussbaumer",
+        "Martins Briedis"
+      ],
+      "position": 8,
+      "date": "2026-11-25",
+      "year": 2026,
+      "venue": "Zenodo",
+      "type": "other",
+      "volume": null,
+      "pages": null,
+      "openAccess": true,
+      "url": "https://doi.org/10.5281/zenodo.24538320",
+      "oaUrl": "https://doi.org/10.5281/zenodo.24538320",
+      "citations": 0,
+      "abstract": "s Birds are known to change altitude during long migratory flights, yet drivers and benefits of this behaviour remain poorly understood. Here, we use 113 long-distance flights from 30 multi-sensor geolocator-tracked Common Starlings Sturnus vulgaris to test whether altitude changes are associated with vertical wind heterogeneity and reflect selective use of winds to reduce energy costs. Birds adjusted altitude in response to vertical wind structure, exhibiting high wind selectivity under headwinds and strong vertical wind heterogeneity, but showed low selectivity under tailwinds or uniform wind conditions. High wind selectivity substantially reduced flight costs, allowing birds to save >20% of flight costs during autumn migration compared to simulated altitude use, whereas low selectivity incurred no additional costs during spring migration dominated by tailwinds. Our findings reveal that a small passerine migrant actively navigates the aeroscape to reduce metabolic flight costs, highlighting a behavioural mechanism with broad implications for migratory performance and survival."
+    },
+    {
+      "id": "10.1038/s41597-026-08873-x",
+      "doi": "10.1038/s41597-026-08873-x",
+      "openalex": "W7237129356",
+      "title": "Standardised multi-sensor geolocator data for bird migration ecology",
+      "authors": [
+        "Raphaël Nussbaumer",
+        "Peter Adamík",
+        "Fraser Bell",
+        "Than J. Boves",
+        "Martins Briedis",
+        "Malcolm D. Burgess",
+        "Violeta Caballero‐López",
+        "Pablo Capilla‐Lasheras",
+        "Andrea J. Contina",
+        "Nathan W. Cooper",
+        "Peter Desmet",
+        "Paul Doniol‐Valcroze",
+        "Paul Dufour",
+        "Ruben Evens",
+        "Katie J. Galletta",
+        "Mathieu Gravey",
+        "Anders Hedenström",
+        "Wieland Heim",
+        "Barbara Helm",
+        "Frédéric Jiguet",
+        "Dmitry Kishkinev",
+        "Diane Klement",
+        "Michiel Lathouwers",
+        "Félix Liechti",
+        "Pablo Macías-Torres",
+        "Petr Procházka",
+        "Garrett S Rhyne",
+        "Yann Rime",
+        "Clark S. Rushing",
+        "Sissel Sjöberg",
+        "Stephanie J. Szarmach",
+        "Michael Ward",
+        "Joanna B. Wong",
+        "Tianhao Zhao"
+      ],
+      "position": 1,
+      "date": "2026-11-20",
+      "year": 2026,
+      "venue": "Scientific Data",
+      "type": "other",
+      "volume": null,
+      "pages": null,
+      "openAccess": true,
+      "url": "https://doi.org/10.1038/s41597-026-08873-x",
+      "oaUrl": "https://www.nature.com/articles/s41597-026-08873-x_reference.pdf",
+      "citations": 0,
+      "abstract": "Multi-sensor geolocators using pressure-based geolocation are becoming increasingly widespread, generating a rapidly growing volume of movement data for birds, covering multiple species, geographic regions, and years. However, differences in data formats, metadata conventions, device types and manufacturers, as well as analysis workflows, currently limit data reuse and cross-study synthesis. Here, we present the GeoLocator Data Package (DP), a standardized framework to publish, curate and combine multi-sensor geolocator data within and across projects. The framework provides a unified and reproducible analysis workflow that enables individual studies using pressure-based geolocators to publish project-specific data packages following a shared structure. These packages can then be aggregated into a single dataset while preserving provenance and attribution. The framework builds on established pressure-based geolocation methods and supports consistent generation of biologically interpretable movement trajectories from multi-sensor data. By following FAIR data principles with documented tools for contributors and users, the GeoLocator DP facilitates reuse of geolocator data for comparative and macro-ecological studies of bird movement."
+    },
+    {
+      "id": "10.13140/rg.2.2.30742.10568",
+      "doi": "10.13140/rg.2.2.30742.10568",
+      "openalex": "W7236845873",
+      "title": "4D reconstruction of bird density",
+      "authors": [
+        "Raphaël Nussbaumer",
+        "Adriaan M. Dokter"
+      ],
+      "position": 1,
+      "date": "2026-11-19",
+      "year": 2026,
+      "venue": null,
+      "type": "article",
+      "volume": null,
+      "pages": null,
+      "openAccess": false,
+      "url": "https://doi.org/10.13140/rg.2.2.30742.10568",
+      "oaUrl": null,
+      "citations": 0,
+      "abstract": null
+    },
     {
       "id": "10.48580/dgzcb",
       "doi": "10.48580/dgzcb",
@@ -127,8 +282,8 @@
       "openAccess": true,
       "url": "https://zenodo.org/doi/10.5281/zenodo.18187093",
       "oaUrl": "https://zenodo.org/doi/10.5281/zenodo.18187093",
-      "citations": 0,
-      "abstract": "GeoLocator Master Data Package The GeoLocator Master Data Package is an aggregated, community-curated dataset that brings together all open-access GeoLocator Data Packages published on the GeoLocator Data Package community. Its primary goal is to provide a single, easy-to-use entry point for researchers wishing to work across multiple projects, species, and regions, while preserving full provenance and attribution to the original data contributors. This master package is derived exclusively from project-level GeoLocator Data Packages and follows the same standardized data-exchange format. It is updated on a regular basis (typically once or twice per year), with each release representing a stable, citable snapshot of all eligible open-access contributions at that time."
+      "citations": 1,
+      "abstract": "GeoLocator Master Data Package The GeoLocator Master Data Package is an aggregated, community-curated dataset that brings together all open-access GeoLocator Data Packages published on the GeoLocator Data Package community. Its primary goal is to provide a single, easy-to-use entry point for researchers wishing to work across multiple projects, species, and regions, while preserving full provenance and attribution to the original data contributors. This master package is derived exclusively from project-level GeoLocator Data Packages and follows the same standardized data-exchange format. It is updated on a regular basis (typically once or twice per year), with each release representing a stable, citable snapshot of all eligible open-access contributions at that time. The Master and the GeoLocator Data Package standard are described in Nussbaumer et al. (2026), Scientific Data."
     },
     {
       "id": "10.1111/con4.70077",
@@ -140,8 +295,8 @@
         "Ian Beggs",
         "Fraser Bell",
         "Pierrick Bocher",
-        "Malcolm Burgess",
-        "Greg Conway",
+        "Malcolm D. Burgess",
+        "Greg J. Conway",
         "Yannig Coulomb",
         "Sophie de Grissac",
         "Rose Delacroix",
@@ -164,7 +319,7 @@
       "openAccess": true,
       "url": "https://doi.org/10.1111/con4.70077",
       "oaUrl": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/con4.70077",
-      "citations": 0,
+      "citations": 1,
       "abstract": "Offshore wind energy is a cornerstone of the transition to renewable energy, yet its rapid expansion raises concerns for wildlife. These concerns notably involve small migratory birds whose movements across marine barriers and therefore potential interactions with offshore wind turbines remain poorly understood. Here, we deployed hundreds of miniature multi‐sensor loggers on 14 small (12–80 g) bird species from eight families near the N‐E Atlantic (Western France and the United Kingdom). We obtained useful data from 13 species and were able to reconstruct their migratory timing, trajectories and flight altitudes with high precision. From 137 sea‐crossing flights across the English Channel and the Bay of Biscay, we reveal that most species crossed these maritime barriers almost exclusively at night and routinely at altitudes below 300 m above sea level, overlapping with turbine rotor‐swept zones, thereby exposing them to multiple threats, including collision risks and displacement through barrier effects. These findings highlight the critical need to include passerine‐sized migrants, often overlooked in biodiversity assessments, in environmental impact studies prior to offshore wind farm installation, as well as in monitoring protocols during the operational phase. Moreover, our study provides a proof‐of‐concept of the utility of multi‐sensor loggers to integrate small bird migration ecology into windfarm planning and sustainable energy transitions."
     },
     {
@@ -192,7 +347,7 @@
       "id": "10.5281/zenodo.21863370",
       "doi": "10.5281/zenodo.21863370",
       "openalex": "W7202031841",
-      "title": "A-Rocha-Kenya/Birds-of-Kenya: v2019.3",
+      "title": "A-Rocha-Kenya/Birds-of-Kenya: v2026.0",
       "authors": [
         "Raphaël Nussbaumer"
       ],
@@ -207,7 +362,7 @@
       "url": "https://doi.org/10.5281/zenodo.21863370",
       "oaUrl": "https://doi.org/10.5281/zenodo.21863370",
       "citations": 0,
-      "abstract": "Corrects two Avibase identifiers in the digital transcription of the 2019 fifth edition. | Printed entry | Previous ID | Corrected ID | | --- | --- | --- | | Lesser Sand Plover | avibase-66DA1FB3 (Siberian) | avibase-828D3D5A (Tibetan) | | Woolly-necked Stork | avibase-F76E7B80 (Asian) | avibase-5157C558 (African) | The Kenyan sand plover records belong to the Tibetan concept. The stork account explicitly names the African form, Ciconia microscelis. Both entries now link to the corresponding species in the 2025 comparison. All 1,181 printed entries are preserved, and the PDF reproduces the original fifth edition. Full changelog"
+      "abstract": "Checklist of the Birds of Kenya — v2026.0 This release follows AviList v2026 and the official eBird taxonomy 2026 (eBird_Taxonomy_v2026-october-2026.csv), with evidence from the September 2026 Kenya EBD. Published 20 November 2026; editorial cutoff 3 November 2026. It supersedes v2025.0, which remains available in the archive. 1,148 species: 1,143 native and 5 naturalized. National checklist membership matches v2025.0. Buffy Pipit (Anthus vaalensis) is recognized by AviList but held out of the checklist until the East African Rarities Committee accepts the Kenyan records (curation/checklist_exclusions.csv). 13 historical additions are flagged Pending EARC. This flag concerns occurrence review and does not decide checklist membership. Four documented, September-scoped source corrections reconcile 42,877 EBD records with the 2026 taxonomy (Little/House Swift lump, Spotted/Mediterranean Flycatcher split, Rufous-naped Lark assignment). Taxonomy comparisons with earlier editions use the shared Avibase concept graph. Attached: the canonical checklist PDF, the checklist CSV (also under its versioned name) and the release manifest. Full release notes: docs/releases/v2026.0.md. Merged in #22."
     },
     {
       "id": "10.5281/zenodo.21811772",
@@ -371,7 +526,7 @@
       "url": "https://doi.org/10.15468/pyzdwt",
       "oaUrl": "https://doi.org/10.15468/pyzdwt",
       "citations": 0,
-      "abstract": "This dataset contains camera trap observations collected during a long-term mammal survey in Dakatcha Woodland, Kilifi County, Kenya, between April 2019 and July 2022. The survey was designed to establish a baseline inventory of medium- and large-bodied terrestrial mammals within and around the A Rocha Dakatcha Nature Reserve and to support conservation planning for this globally important biodiversity hotspot. The survey comprised 122 camera trap deployments using Reconyx HyperFire infrared cameras, representing 6,779 camera-trap days of sampling effort. Cameras were deployed for approximately two months per location before being moved to new sites, providing broad spatial coverage across the study area. Cameras were positioned along wildlife trails or other locations showing evidence of mammal activity and were programmed to capture three photographs per trigger. Images were managed and classified using Wildlife Insights, which was used throughout the project for deployment management, image annotation, species identification, and quality control. The complete project, including all classified images and metadata, is publicly available at https://app.wildlifeinsights.org/public-project/2001317/my_first_project_1587661402925. Images were manually classified and identified to the lowest taxonomic level possible. When species-level identification was not possible, records were assigned to the highest confidently identified taxonomic rank. The published dataset includes wild mammals, as well as records of humans and domestic animals detected during the survey. Independent detection events were defined using a one-hour interval between consecutive records of the same taxon at the same camera. The dataset is published as a Camtrap Data Package following the open camera trap data standard, facilitating interoperability and reuse through GBIF and other biodiversity data infrastructures. It provides occurrence records together with deployment metadata, camera locations, sampling effort, timestamps, and associated media references where available. The scripts used to convert the Wildlife Insights export into the published Camtrap Data Package, together with all analyses and figures presented in the accompanying report, are openly available at https://github.com/A-Rocha-Kenya/CamTrapDakatcha, providing a fully reproducible workflow from image classifications to the published dataset and report. The survey documented 28 wild mammal species, including globally threatened species such as the Endangered Golden-rumped Sengi (Rhynchocyon chrysopygus) and the Vulnerable Leopard (Panthera pardus). Beyond species occurrences, the dataset supports studies of species distributions, occupancy, relative abundance, activity patterns, community composition, and long-term monitoring of mammal populations in East African coastal forests. A detailed analysis of the survey methods, species accounts, and conservation implications is presented in the accompanying report, Mammal diversity survey in Dakatcha Woodland, Kenya: Results from a four-year camera trap survey (2019–2022).Data have been standardized to Darwin Core using the camtrapdp R package and only include observations (and associated media) of animals. Excluded are records that document blank or unclassified media vehicles and observations of humans."
+      "abstract": "This dataset contains camera trap observations collected during a long-term mammal survey in Dakatcha Woodland, Kilifi County, Kenya, between April 2019 and July 2022. The survey was designed to establish a baseline inventory of medium- and large-bodied terrestrial mammals within and around the A Rocha Dakatcha Nature Reserve and to support conservation planning for this globally important biodiversity hotspot. The survey comprised 122 camera trap deployments using Reconyx HyperFire infrared cameras, representing 6,779 camera-trap days of sampling effort. Cameras were deployed for approximately two months per location before being moved to new sites, providing broad spatial coverage across the study area. Cameras were positioned along wildlife trails or other locations showing evidence of mammal activity and were programmed to capture three photographs per trigger. Images were managed and classified using Wildlife Insights, which was used throughout the project for deployment management, image annotation, species identification, and quality control. The complete project, including all classified images and metadata, is publicly available at https://app.wildlifeinsights.org/public-project/2001317/my_first_project_1587661402925. Images were manually classified and identified to the lowest taxonomic level possible. When species-level identification was not possible, records were assigned to the highest confidently identified taxonomic rank. The published dataset includes wild mammals, as well as records of humans and domestic animals detected during the survey. Independent detection events were defined using a one-hour interval between consecutive records of the same taxon at the same camera. The dataset is published as a Camtrap Data Package following the open camera trap data standard, facilitating interoperability and reuse through GBIF and other biodiversity data infrastructures. It provides occurrence records together with deployment metadata, camera locations, sampling effort, timestamps, and associated media references where available. The scripts used to convert the Wildlife Insights export into the published Camtrap Data Package, together with all analyses and figures presented in the accompanying report, are openly available at https://github.com/A-Rocha-Kenya/CamTrapDakatcha, providing a fully reproducible workflow from image classifications to the published dataset and report. The survey documented 28 wild mammal species, including globally threatened species such as the Endangered Golden-rumped Sengi (Rhynchocyon chrysopygus) and the Vulnerable Leopard (Panthera pardus). Beyond species occurrences, the dataset supports studies of species distributions, occupancy, relative abundance, activity patterns, community composition, and long-term monitoring of mammal populations in East African coastal forests. A detailed analysis of the survey methods, species accounts, and conservation implications is presented in the accompanying report, Mammal diversity survey in Dakatcha Woodland, Kenya: Results from a four-year camera trap survey (2019–2022). Data have been standardized to Darwin Core using the camtrapdp R package and only include observations (and associated media) of animals. Excluded are records that document blank or unclassified media vehicles and observations of humans."
     },
     {
       "id": "10.1111/2041-210x.70355",
@@ -401,7 +556,7 @@
       "url": "https://doi.org/10.1111/2041-210x.70355",
       "oaUrl": "https://doi.org/10.1111/2041-210x.70355",
       "citations": 0,
-      "abstract": "Many migratory animals use spatial variation in the Earth's magnetic field for orientation and navigation. This raises the possibility of exploiting these same cues to geolocate and track migratory animals throughout their annual journeys. Magnetic‐based geolocation could be particularly valuable for small aerial and aquatic species, for which the most precise pressure‐based geolocation cannot be applied. We developed a novel geolocation method, implemented in the R package GeoMagR ( https://geopressure.org/GeoMagR/ ) that uses three‐axis magnetic field measurements from lightweight multi‐sensor tags. The workflow consists of: (i) tilt compensation and magnetic calibration; (ii) extraction of time series of magnetic intensity and inclination; and (iii) generation of spatial likelihood maps using the World Magnetic Model (WMM). We evaluated the method using field data to assess achievable spatial precision and potential complementarity with other geolocation techniques. Magnetic geolocation achieved a typical spatial accuracy of ~150 km in latitude but provided little constraint in longitude. When combined with light‐based geolocation, which offers high longitudinal accuracy but poor latitudinal resolution, the integration markedly improved overall position estimates. Magnetic geolocation is a viable complementary tool for tracking small avian species, particularly in contexts where pressure‐based methods cannot be used. By independently resolving latitude, it enhances spatial inference when integrated with other geolocation data sources. This processing of 3D magnetic and acceleration data from geolocators also extends their use beyond positioning, enabling applications in studies of behaviour and navigation."
+      "abstract": "Many migratory animals use spatial variation in the Earth's magnetic field for orientation and navigation. This raises the possibility of exploiting these same cues to geolocate and track migratory animals throughout their annual journeys. Magnetic‐based geolocation could be particularly valuable for small aerial and aquatic species, for which the most precise pressure‐based geolocation cannot be applied. We developed a novel geolocation method, implemented in the R package GeoMagR (https://geopressure.org/GeoMagR/) that uses three‐axis magnetic field measurements from lightweight multi‐sensor tags. The workflow consists of: (i) tilt compensation and magnetic calibration; (ii) extraction of time series of magnetic intensity and inclination; and (iii) generation of spatial likelihood maps using the World Magnetic Model (WMM). We evaluated the method using field data to assess achievable spatial precision and potential complementarity with other geolocation techniques. Magnetic geolocation achieved a typical spatial accuracy of ~150 km in latitude but provided little constraint in longitude. When combined with light‐based geolocation, which offers high longitudinal accuracy but poor latitudinal resolution, the integration markedly improved overall position estimates. Magnetic geolocation is a viable complementary tool for tracking small avian species, particularly in contexts where pressure‐based methods cannot be used. By independently resolving latitude, it enhances spatial inference when integrated with other geolocation data sources. This processing of 3D magnetic and acceleration data from geolocators also extends their use beyond positioning, enabling applications in studies of behaviour and navigation."
     },
     {
       "id": "10.1016/j.cub.2026.06.030",
@@ -416,7 +571,7 @@
         "Peter Adamík",
         "Susanne Åkesson",
         "Raphaël Arlettaz",
-        "Arnaud G. Barras",
+        "Arnaud Barras",
         "Nyambayar Batbayar",
         "Ian Beggs",
         "Fraser Bell",
@@ -425,13 +580,13 @@
         "Pierrick Bocher",
         "Than J. Boves",
         "Jesper Brodersen",
-        "Malcolm Burgess",
+        "Malcolm D. Burgess",
         "Lars Burnus",
         "Violeta Caballero‐López",
         "Pablo Capilla‐Lasheras",
         "Jocelyn Champagnon",
         "Andrea J. Contina",
-        "Greg Conway",
+        "Greg J. Conway",
         "Nathan W. Cooper",
         "Batmunkh Davaasuren",
         "Emily R. Donahue",
@@ -490,7 +645,7 @@
       "openAccess": true,
       "url": "https://doi.org/10.1016/j.cub.2026.06.030",
       "oaUrl": "https://doi.org/10.1016/j.cub.2026.06.030",
-      "citations": 2,
+      "citations": 4,
       "abstract": "Most bird species are diurnal but drastically change their diel cycle of activity to migrate at night. Nocturnal migration has been documented using different methods (e.g., experiments, radar and radio tracking, and acoustic monitoring), but accurately quantifying the proportion of nocturnal versus diurnal flight at the individual and species levels, and understanding how this behavior evolved across the avian tree, has remained methodologically challenging. 1 1. Dokter, A.M. ∙ Farnsworth, A. ∙ Fink, D. ... Seasonal abundance and survival of North America’s migratory avifauna determined by weather radar Nat. Ecol. Evol. 2018; 2 :1603-1609 Crossref Scopus (179) PubMed Google Scholar , 2 2. Mukhin, A. ∙ Grinkevich, V. ∙ Helm, B. Under Cover of Darkness: Nocturnal Life of Diurnal Birds J. Biol. Rhythms. 2009; 24 :225-231 Crossref Scopus (31) PubMed Google Scholar , 3 3. Hüppop, O. ∙ Ciach, M. ∙ Diehl, R. ... Perspectives and challenges for the use of radar in biological conservation Ecography. 2019; 42 :912-930 Crossref Scopus (47) Google Scholar Such uncertainty is not only of theoretical importance but also limits our ability to mitigate conservation threats, particularly from light pollution and building collisions. 4 4. Burt, C.S. ∙ Kelly, J.F. ∙ Trankina, G.E. ... The effects of light pollution on migratory animal behavior Trends Ecol. Evol. 2023; 38 :355-368 Full Text Full Text (PDF) Scopus (78) PubMed Google Scholar , 5 5. Van Doren, B.M. ∙ Horton, K.G. ∙ Dokter, A.M. ... High-intensity urban light installation dramatically alters nocturnal bird migration Proc. Natl. Acad. Sci. USA. 2017; 114 :11175-11180 Crossref Scopus (272) PubMed Google Scholar , 6 6. Horton, K.G. ∙ Nilsson, C. ∙ Van Doren, B.M. ... Bright lights in the big cities: migratory birds’ exposure to artificial light Front. Ecol. Environ. 2019; 17 :209-214 Crossref Scopus (132) Google Scholar With multi-sensor geolocators recording light, barometric pressure, and activity, 7 7. Liechti, F. ∙ Bauer, S. ∙ Dhanjal-Adams, K.L. ... Miniaturized multi-sensor loggers provide new insight into year-round flight behaviour of small trans-Sahara avian migrants Mov. Ecol. 2018; 6 , 19 Crossref Scopus (76) PubMed Google Scholar , 8 8. Sjöberg, S. ∙ Pedersen, L. ∙ Malmiga, G. ... Barometer logging reveals new dimensions of individual songbird migration J. Avian Biol. 2018; 49 , e01821 Crossref Scopus (39) Google Scholar we reconstructed high-resolution migratory trajectories 9 9. Nussbaumer, R. ∙ Gravey, M. ∙ Briedis, M. ... Global positioning with animal-borne pressure sensors Methods Ecol. Evol. 2023; 14 :1104-1117 Crossref Scopus (29) Google Scholar , 10 10. Nussbaumer, R. ∙ Gravey, M. ∙ Briedis, M. ... Reconstructing bird trajectories from pressure and wind data using a highly optimized hidden Markov model Methods Ecol. Evol. 2023; 14 :1118-1129 Crossref Scopus (20) Google Scholar for 411 individuals from 56 small- or medium-sized landbird species across four continents and measured the proportion of each flight that occurred during night or day. Our species-level quantification confirmed nocturnal migration as the dominant strategy among small landbirds, while also providing precise flight proportion estimates across a broad taxonomic sample and refining the classification of several species previously described as partial or facultative diurnal migrants. We found that birds initiated and ended migratory flights near civil dusk and dawn, thereby maximizing nocturnal travel. The phylogenetic signal we detected indicates that nocturnal migration is largely conserved within lineages. While nocturnal migration confers multiple advantages, the relative importance of the proposed drivers remains to be determined. 11 11. Moore, F.R. Sunset and the orientation behavior of migrating birds Biol. Rev. 1987; 62 :65-86 Crossref Scopus (118) Google Scholar , 12 12. Alerstam, T. Flight by night or day? Optimal daily timing of bird migration J. Theor. Biol. 2009; 258 :530-536 Crossref Scopus (116) PubMed Google Scholar Our study provides species-specific quantification of nocturnal migration, highlights tracking gaps across taxa and regions, and opens new avenues for studying the evolutionary, ecological, and sensory drivers of nocturnal migratory flights."
     },
     {
@@ -510,7 +665,7 @@
       "venue": "Diversity and Distributions",
       "type": "article",
       "volume": "32",
-      "pages": null,
+      "pages": "e70243",
       "openAccess": true,
       "url": "https://doi.org/10.1111/ddi.70243",
       "oaUrl": "https://doi.org/10.1111/ddi.70243",
@@ -587,6 +742,27 @@
       "abstract": "This Geolocator Data Package contains the raw and analyzed data (using GeoPressureR) for 13 Pied Flycatcher (Ficedula hypoleuca) tracked in 2021 and 2022 from East Dartmoor, UK. If you would like to use the data, please contact Malcolm Burgess (m.d.burgess@exeter.ac.uk). This data is currently in the process of being published in several research articles."
     },
     {
+      "id": "10.5281/zenodo.19217142",
+      "doi": "10.5281/zenodo.19217142",
+      "openalex": "W7140318878",
+      "title": "GeoMagR: Geolocation by Magnetic Field",
+      "authors": [
+        "Raphaël Nussbaumer"
+      ],
+      "position": 1,
+      "date": "2026-03-25",
+      "year": 2026,
+      "venue": "Zenodo",
+      "type": "software",
+      "volume": null,
+      "pages": null,
+      "openAccess": true,
+      "url": "https://doi.org/10.5281/zenodo.19217142",
+      "oaUrl": "https://doi.org/10.5281/zenodo.19217142",
+      "citations": 1,
+      "abstract": "Provides methods to produce likelihood maps of position based on magnetic field data, including calibration, outlier removal, and interactive 3D visualization. Designed for use with animal geolocation workflows and fully compatible with the GeoPressureR framework (see https://geopressure.org/GeoPressureR). Includes functions for calibration, map generation, and integration with World Magnetic Model data."
+    },
+    {
       "id": "10.1093/ornithapp/duag018",
       "doi": "10.1093/ornithapp/duag018",
       "openalex": "W7136044342",
@@ -604,7 +780,7 @@
         "Philip C. Stouffer"
       ],
       "position": 9,
-      "date": "2026-03-12",
+      "date": "2026-03-15",
       "year": 2026,
       "venue": "Ornithological Applications",
       "type": "article",
@@ -613,8 +789,8 @@
       "openAccess": false,
       "url": "https://doi.org/10.1093/ornithapp/duag018",
       "oaUrl": null,
-      "citations": 1,
-      "abstract": "Conserving migratory birds requires a detailed understanding of their full annual cycle, including nonbreeding distributions, migratory pathways, migratory phenology, and patterns of migratory connectivity. This information could be particularly important for managing Limnothlypis swainsonii (Swainson’s Warbler), a Nearctic–Neotropical migrant of conservation concern. We tracked L. swainsonii from across their breeding distribution in the southeastern U.S. to identify migration routes and nonbreeding locations. In addition to traditional light-level geolocators, we used barometric pressure data collected by multisensor geolocators (pressure tags), which we combined with a global weather reanalysis and a movement model (GeoPressureR) to estimate precise, continuous locations, and collect previously unavailable flight behavior data. We deployed 43 pressure tags and 43 light-level geolocators on breeding male L. swainsonii across 6 states in 2021. We recaptured 31 (36%) tagged individuals in 2022, with 26 tags used for analysis. Light-level geolocators (n = 12) experienced chronic shading, resulting in broad nonbreeding estimates and little information during migration. Pressure tags (n = 14), however, provided accurate nonbreeding estimates (∼10–40 km) and all stopover regions. We found a longitudinal divide in nonbreeding distributions: western breeders of the Mississippi Valley and Missouri Ozarks migrated across the Gulf of Mexico to spend the nonbreeding season in the Yucatan Peninsula; eastern breeders from the Appalachians and Atlantic Coastal Plains migrated to Cuba and the Bahamas, with en route stops in Florida and Georgia. Pressure tags also revealed precise details of migratory movements, including phenology, flight durations, and altitudes. Most notably, individuals traveled significantly faster and spent less time at stopovers during fall migration than in spring, antithetical to current understanding. Migratory pathways and wintering grounds of L. swainsonii suggest eastern and western breeding populations experience different environmental conditions, ecological and anthropogenic barriers, and habitat quality during migration.How to CiteRhyne, G.S., A. M. Peele, L. P. Bulluck, T. J. Boves, D. A. Buehler, J. Tyrrell, M. Johnson, D. W. Rader, R. Nussbaumer, and P. C. Stouffer (2026). Rangewide connectivity and migration ecology in Limnothlypis swainsonii (Swainson’s Warbler) uncovered with barometric geolocators. Ornithological Applications 128:duag018."
+      "citations": 2,
+      "abstract": "Conserving migratory birds requires a detailed understanding of their full annual cycle, including nonbreeding distributions, migratory pathways, migratory phenology, and patterns of migratory connectivity. This information could be particularly important for managing Limnothlypis swainsonii (Swainson’s Warbler), a Nearctic–Neotropical migrant of conservation concern. We tracked L. swainsonii from across their breeding distribution in the southeastern U.S. to identify migration routes and nonbreeding locations. In addition to traditional light-level geolocators, we used barometric pressure data collected by multisensor geolocators (pressure tags), which we combined with a global weather reanalysis and a movement model (GeoPressureR) to estimate precise, continuous locations, and collect previously unavailable flight behavior data. We deployed 43 pressure tags and 43 light-level geolocators on breeding male L. swainsonii across 6 states in 2021. We recaptured 31 (36%) tagged individuals in 2022, with 26 tags used for analysis. Light-level geolocators (n = 12) experienced chronic shading, resulting in broad nonbreeding estimates and little information during migration. Pressure tags (n = 14), however, provided accurate nonbreeding estimates (∼10–40 km) and all stopover regions. We found a longitudinal divide in nonbreeding distributions: western breeders of the Mississippi Valley and Missouri Ozarks migrated across the Gulf of Mexico to spend the nonbreeding season in the Yucatan Peninsula; eastern breeders from the Appalachians and Atlantic Coastal Plains migrated to Cuba and the Bahamas, with en route stops in Florida and Georgia. Pressure tags also revealed precise details of migratory movements, including phenology, flight durations, and altitudes. Most notably, individuals traveled significantly faster and spent less time at stopovers during fall migration than in spring, antithetical to current understanding. Migratory pathways and wintering grounds of L. swainsonii suggest eastern and western breeding populations experience different environmental conditions, ecological and anthropogenic barriers, and habitat quality during migration. How to CiteRhyne, G.S., A. M. Peele, L. P. Bulluck, T. J. Boves, D. A. Buehler, J. Tyrrell, M. Johnson, D. W. Rader, R. Nussbaumer, and P. C. Stouffer (2026). Rangewide connectivity and migration ecology in Limnothlypis swainsonii (Swainson’s Warbler) uncovered with barometric geolocators. Ornithological Applications 128:duag018."
     },
     {
       "id": "10.5194/wbf2026-992",
@@ -639,7 +815,7 @@
       "url": "https://doi.org/10.5194/wbf2026-992",
       "oaUrl": "https://doi.org/10.5194/wbf2026-992",
       "citations": 0,
-      "abstract": "With global ambitions to decarbonize the energy system, the installed capacity of wind turbines will continue to increase dramatically worldwide. This raises concerns about environmental impacts of wind energy infrastructure and operations, particularly for collision of aerial wildlife.Using a network of weather surveillance radars, we quantified numbers, timing and spatial extent of nightly and annual large-scale bird movements over Western Europe. We also mapped onshore windfarms and calculated potential energy production using wind speeds and distribution data. Integrating 3D bird movement patterns, turbine traits and energy production, we estimated the number of birds that are potentially at risk of collision because they fly in proximity to wind turbines and at heights of rotating blades.We found that an average of 794 birds flew through the rotor-swept area of a single wind turbine per year, yielding an estimated total of 208 million birds potentially at risk of colliding over the year across the study area. Yet, there was considerable spatial and temporal variation in the number of birds at risk, with peaks over the two seasons of intense migration. When accounting for the dynamic orientation of wind turbines in response to main wind direction, this number was reduced to 134 million birds and further to 114 million when considering cut-in and cut-out wind speeds during which blades cease rotating. Potential energy production varied geographically but was reatively evenly spread over the year, with a total of 718 petajoules (or nearly 200,000 kilowatt hours).To demonstrate the potential for designing measures to mitigate risk to aerial biodiversity, we derive several curtailment scenarios and compare costs and benefits for energy production and conserving biodiversity and show that surprisingly efficient trade-offs are possible. Thus, with our approach we can derive solutions for addressing multiple, seemingly contrasting challenges - the need for a transition to net-zero and to halt biodiversity loss."
+      "abstract": "With global ambitions to decarbonize the energy system, the installed capacity of wind turbines will continue to increase dramatically worldwide. This raises concerns about environmental impacts of wind energy infrastructure and operations, particularly for collision of aerial wildlife. Using a network of weather surveillance radars, we quantified numbers, timing and spatial extent of nightly and annual large-scale bird movements over Western Europe. We also mapped onshore windfarms and calculated potential energy production using wind speeds and distribution data. Integrating 3D bird movement patterns, turbine traits and energy production, we estimated the number of birds that are potentially at risk of collision because they fly in proximity to wind turbines and at heights of rotating blades. We found that an average of 794 birds flew through the rotor-swept area of a single wind turbine per year, yielding an estimated total of 208 million birds potentially at risk of colliding over the year across the study area. Yet, there was considerable spatial and temporal variation in the number of birds at risk, with peaks over the two seasons of intense migration. When accounting for the dynamic orientation of wind turbines in response to main wind direction, this number was reduced to 134 million birds and further to 114 million when considering cut-in and cut-out wind speeds during which blades cease rotating. Potential energy production varied geographically but was reatively evenly spread over the year, with a total of 718 petajoules (or nearly 200,000 kilowatt hours). To demonstrate the potential for designing measures to mitigate risk to aerial biodiversity, we derive several curtailment scenarios and compare costs and benefits for energy production and conserving biodiversity and show that surprisingly efficient trade-offs are possible. Thus, with our approach we can derive solutions for addressing multiple, seemingly contrasting challenges - the need for a transition to net-zero and to halt biodiversity loss."
     },
     {
       "id": "10.5281/zenodo.18839340",
@@ -705,6 +881,133 @@
       "abstract": null
     },
     {
+      "id": "10.48580/dgvtg",
+      "doi": "10.48580/dgvtg",
+      "openalex": "W7117770963",
+      "title": "Catalogue of Life",
+      "authors": [
+        "Olaf Bánki",
+        "Yury Roskov",
+        "Markus Döring",
+        "Geoff Ower",
+        "Diana Hernández-Robles",
+        "Camila Andrea Plata Corredor",
+        "Thomas Stjernegaard Jeppesen",
+        "Ari Örn",
+        "Thomas Pape",
+        "Donald Hobern",
+        "Stephen Thomas Garnett",
+        "Holly Little",
+        "R. Edward DeWalt",
+        "J. R. Miller",
+        "Thomas M. Orrell",
+        "Rolf Aalbu",
+        "John Abbott",
+        "Cristina Abreu",
+        "Arturo Acero P.",
+        "Orlando A. Acevedo-Charry",
+        "Tim Adriaens",
+        "Carlos Aedo",
+        "E. Aescht",
+        "Donat Agosti",
+        "Henry D. Agudelo‐Zamora",
+        "Wolfgang Ahlmer",
+        "Shane T. Ahyong",
+        "Mohammad Akhoundi",
+        "Cristián Aldea",
+        "David J. Alderman",
+        "Sara N. Alexander",
+        "Miguel A. Alonso-Zarazaga",
+        "Belinda Alvarez",
+        "Natalia Borisovna Ananjeva",
+        "Pauline Anastasiu",
+        "Andrey José de Andrade",
+        "Giovani Carlos Andrella",
+        "Marilyn Anions",
+        "Anonymus",
+        "Lucas Silveira Antonietto",
+        "Claudia Arango",
+        "Μαργαρίτα Αριανούτσου",
+        "Emmanuel Arriaga‐Varela",
+        "Tom Artois",
+        "Oscar Ascuntar-Osnas",
+        "Margoth Atahuachi Burgos",
+        "Stephen Douglas Atkinson",
+        "John J. Atwood",
+        "Sylvie Augustin",
+        "Jorge Enrique Avendaño",
+        "Jorge Enrique Avendaño C.",
+        "Sven Bacher",
+        "Maria Backlund",
+        "Ângela Lúcia Bagnatori Sartori",
+        "Nicolas Bailly",
+        "Joaquín Baixeras",
+        "Edward Baker",
+        "Anoop Puthuparambil Balan",
+        "Emilio Balletto",
+        "Rammohan R. Balusu",
+        "Roger Bamber",
+        "Subir Bandyopadhyay",
+        "H. Barber-James",
+        "Rafael Barbosa Pinto",
+        "Russell Barrett",
+        "Mayelis M. Barros-Barrios",
+        "L. Bartolozzi",
+        "I. Bartsch",
+        "Albert Baya",
+        "Corina Başnou",
+        "George Beccaloni",
+        "Jean‐Nicolas Beisel",
+        "C. L. Bellamy",
+        "Denise Bellan‐Santini",
+        "P.F. Bellinger",
+        "Beatriz S Beltrán León",
+        "Yair Ben-Dov",
+        "Laurance Benichou",
+        "Humberto A. Berlanga",
+        "María Fernanda Bermúdez Higinio",
+        "James P. Bernot",
+        "Sandro Bertolino",
+        "Julius Beta",
+        "Gabriel Biffi",
+        "Isabel Blasco-Costa",
+        "Theo Blick",
+        "James S. Boatwright",
+        "Phil Bock",
+        "Juan David Bogotá‐Gregory",
+        "Barry Bolton",
+        "Laura Bonesi",
+        "Leonardo Maurici Borges",
+        "Paulo A. V. Borges",
+        "Roseli L. C. Bortoluzzi",
+        "Robert L. Bossard",
+        "Cornelio Andrés Bota-Sierra",
+        "Juan Pablo Botero",
+        "Patrice Bouchard",
+        "Nicole Boury‐Esnault",
+        "Yves Bousquet"
+      ],
+      "position": null,
+      "date": "2025-12-21",
+      "year": 2025,
+      "venue": "Catalogue of Life",
+      "type": "dataset",
+      "volume": null,
+      "pages": null,
+      "openAccess": true,
+      "url": "https://doi.org/10.48580/dgvtg",
+      "oaUrl": "https://doi.org/10.48580/dgvtg",
+      "citations": 30,
+      "abstract": null,
+      "alternateDois": [
+        "10.48580/dgwnl",
+        "10.48580/dgxjw",
+        "10.48580/dgxbb",
+        "10.48580/dgw64",
+        "10.48580/dgwv9.v4"
+      ]
+    },
+    {
       "id": "10.5281/zenodo.17960033",
       "doi": "10.5281/zenodo.17960033",
       "openalex": "W7126232460",
@@ -739,7 +1042,7 @@
         "Raphaël Nussbaumer",
         "Martins Briedis",
         "Pierrick Bocher",
-        "Greg Conway",
+        "Greg J. Conway",
         "Yannig Coulomb",
         "Rose Delacroix",
         "Thomas Dagonet",
@@ -748,7 +1051,7 @@
         "Bastien Jeannin",
         "Robin Monchatre",
         "Fanny Rey",
-        "Stephan Tillo",
+        "Stéphan Tillo",
         "Jocelyn Champagnon",
         "Olivier Duriez",
         "Frédéric Jiguet"
@@ -763,8 +1066,11 @@
       "openAccess": true,
       "url": "https://doi.org/10.1016/j.isci.2025.114466",
       "oaUrl": "https://doi.org/10.1016/j.isci.2025.114466",
-      "citations": 19,
-      "abstract": "Recent tracking technologies have revealed remarkable diel flight altitude changes over the Sahara Desert in small migratory birds. However, the drivers and traits behind these strategies remain poorly understood, partly because few species and barriers have been studied. Using a dataset from 67 recovered multi-sensor loggers across 17 species, we examined how small landbirds cross two major marine barriers (the Bay of Biscay, the Mediterranean Sea) and the Sahara. We then used a comparative approach to test the influence of wing morphology, wing structure, and plumage color on flight altitude. Birds showed important differences across barriers: over the desert, they averaged 1,600 m at night and 2,800 m during prolonged daytime flights, while marine crossings occurred lower (750 m), sometimes just above water. Flight altitude increased with wing area, and species with shorter wing bones and darker plumage flew higher over the Sahara, likely to enhance heat dissipation and reduce solar heating. These findings refine hypotheses on barrier-crossing strategies and suggest broader ecological and evolutionary implications."
+      "citations": 18,
+      "abstract": "Recent tracking technologies have revealed remarkable diel flight altitude changes over the Sahara Desert in small migratory birds. However, the drivers and traits behind these strategies remain poorly understood, partly because few species and barriers have been studied. Using a dataset from 67 recovered multi-sensor loggers across 17 species, we examined how small landbirds cross two major marine barriers (the Bay of Biscay, the Mediterranean Sea) and the Sahara. We then used a comparative approach to test the influence of wing morphology, wing structure, and plumage color on flight altitude. Birds showed important differences across barriers: over the desert, they averaged 1,600 m at night and 2,800 m during prolonged daytime flights, while marine crossings occurred lower (750 m), sometimes just above water. Flight altitude increased with wing area, and species with shorter wing bones and darker plumage flew higher over the Sahara, likely to enhance heat dissipation and reduce solar heating. These findings refine hypotheses on barrier-crossing strategies and suggest broader ecological and evolutionary implications.",
+      "alternateDois": [
+        "10.1016/j.isci.2025.114466"
+      ]
     },
     {
       "id": "10.5281/zenodo.17779416",
@@ -787,7 +1093,7 @@
       "volume": null,
       "pages": null,
       "openAccess": true,
-      "url": "https://doi.org/10.5281/zenodo.17779416",
+      "url": "https://hdl.handle.net/11250/5555429",
       "oaUrl": "https://doi.org/10.5281/zenodo.17779416",
       "citations": 0,
       "abstract": "This repository contains the raw data and the trajectory information generated with the GeoPressureR workflow from 4 multisensor data loggers, equipped on male snow buntings Plectrophenax nivalis in Adventsdalen, Svalbard, in 2017 and 2018."
@@ -814,7 +1120,7 @@
         "Joe Miller",
         "Thomas M. Orrell",
         "Rolf Aalbu",
-        "John Abbott",
+        "John C. Abbott",
         "Cristina Abreu",
         "Arturo Acero P",
         "Orlando Acevedo-Charry",
@@ -824,10 +1130,10 @@
         "Donat Agosti",
         "Henry D. Agudelo‐Zamora",
         "Wolfgang Ahlmer",
-        "Shane Ahyong",
+        "Shane T. Ahyong",
         "Mohammad Akhoundi",
         "Cristián Aldea",
-        "David Alderman",
+        "David J. Alderman",
         "Sara Alexander",
         "Miguel A. Alonso-Zarazaga",
         "Belinda Alvarez",
@@ -864,7 +1170,7 @@
         "Rafael Barbosa Pinto",
         "Russell Barrett",
         "Mayelis Barros-Barrios",
-        "L. Bartolozzi",
+        "Luca Bartolozzi",
         "I. Bartsch",
         "Albert Baya",
         "Corina Başnou",
@@ -972,10 +1278,11 @@
       "openalex": "W7106708129",
       "title": "GeoLocator Data Package: Marsh Warbler from Luxembourg",
       "authors": [
-        "Yohannes, Elizabeth",
+        "Elizabeth Yohannes",
         "Dave Lutgen",
-        "Zacmane, Elza Marija",
-        "Nussbaumer, Raphaël"
+        "Elza Marija Zacmane",
+        "Raphaël Nussbaumer",
+        "Yann Rime"
       ],
       "position": 4,
       "date": "2025-08-12",
@@ -996,11 +1303,11 @@
       "openalex": "W7106841426",
       "title": "GeoLocator Data Package: Red-capped Robin-Chat and Mangrove Kingfisher from Kenya",
       "authors": [
-        "Nussbaumer, Raphaël",
-        "Kirao, Lennox",
+        "Raphaël Nussbaumer",
+        "Lennox Kirao",
         "Félix Liechti",
-        "Rime, Yann",
-        "Jackson, Colin"
+        "Yann Rime",
+        "Colin H. W. Jackson"
       ],
       "position": 1,
       "date": "2025-08-11",
@@ -1106,6 +1413,28 @@
       "abstract": "Temporal coverage: 2009-07-01 - 2017-08-09Number of tags tags: 1201 measurements: 137 light: 137 pressure: 21 activity: 21 temperature_external: 15 magnetic: 21 paths: 21 pressurepaths: 21 Data Collection The data were collected as part of a long-term conservation and research project on hoopoes in the Valais, Switzerland. The birds breed in the about 600 nest boxes installed in the study area, which covers about 64 km2 along the Rhône between Martigny and Sierre and has been running at its current size since 2002. For a description of the study area and the project, see Arlettaz et al. (https://academic.oup.com/bioscience/article/60/10/835/231658) or Plard et al. (https://onlinelibrary.wiley.com/doi/full/10.1002/ece3.6244). Data Curation The raw geolocator data have been stored on internal server at the Swiss Ornithological Instute and the technical team including a table with metadata on geolocator (device model, settings etc..) Using GeoLocatoR, we combined (1) the raw geolocator data, (2) the information on the internal server of the vogelwarte and (3) the ringing data of the hoopoe to create this GeoLocator Data Package. During this process we followed the instruction on the GeoPressureManual using the GeoPressureTemplate Rafnuss/SwissHoopoe. Data Analysis The creation of the track was performed using GeoPressureR package. The code and parameters used in the model can be found at Rafnuss/SwissHoopoe."
     },
     {
+      "id": "10.13140/rg.2.2.14384.32001",
+      "doi": "10.13140/rg.2.2.14384.32001",
+      "openalex": "W7236804835",
+      "title": "Predicting Counts of Raptor Migration",
+      "authors": [
+        "Raphaël Nussbaumer",
+        "Amédée Roy"
+      ],
+      "position": 1,
+      "date": "2025-01-01",
+      "year": 2025,
+      "venue": null,
+      "type": "article",
+      "volume": null,
+      "pages": null,
+      "openAccess": false,
+      "url": "https://doi.org/10.13140/rg.2.2.14384.32001",
+      "oaUrl": null,
+      "citations": 0,
+      "abstract": null
+    },
+    {
       "id": "10.1098/rspb.2024.2633",
       "doi": "10.1098/rspb.2024.2633",
       "openalex": "W4406640858",
@@ -1127,16 +1456,16 @@
       "openAccess": true,
       "url": "https://doi.org/10.1098/rspb.2024.2633",
       "oaUrl": "https://doi.org/10.1098/rspb.2024.2633",
-      "citations": 6,
+      "citations": 8,
       "abstract": "The main features of long-distance migration are derived from landbirds breeding in the Northern Hemisphere. Little is known about migration within the tropics, presumably because tropical species typically move opportunistically and over shorter distances. However, such generalizations are weakened by a lack of solid data on spatial, temporal and behavioural patterns of intra-tropical migrations. To start filling the research gap, we provide comprehensive data for small-sized intra-African migrants, woodland kingfishers. We inferred stationary locations, migration timing, flight behaviour and wind experienced en route from multi-sensor loggers recording atmospheric pressure, light and acceleration. After breeding in South Africa, all tagged individuals migrated 4000 km to South Sudan, spending their non-breeding period within 100 km of each other. Thereby, woodland kingfishers tracked their climatic niche, using two rainy seasons in open woodland across the Equator. Migratory flights were strictly nocturnal, reaching 2890 m.a.s.l. Flights were unusually short, but lengthened when crossing rainforests, a behavioural adjustment similar to barrier-crossing along well-described flyways. These results suggest that long-distance intra-tropical migration displays patterns that are surprisingly similar to other flyways. Pending confirmation in other species, intra-tropical migrations might be more extensive and less flexible than assumed, underlining the importance of further research guiding conservation efforts."
     },
     {
       "id": "10.5281/zenodo.14364135",
       "doi": "10.5281/zenodo.14364135",
       "openalex": "W6949393687",
-      "title": "Geolocator Data Package: Trajectories of Northern Wheatears breeding in Val Piora (Switzerland) and Val Troncea (Italy)",
+      "title": "GeoLocator Data Package: Trajectories of Northern Wheatears breeding in Val Piora (Switzerland) and Val Troncea (Italy)",
       "authors": [
-        "Nussbaumer, Raphaël",
+        "Raphaël Nussbaumer",
         "Yann Rime"
       ],
       "position": 1,
@@ -1166,9 +1495,9 @@
         "Gladys Nyakeru Kung'u",
         "Anthony Kuria",
         "Eliot T. Miller",
-        "PAUL KARIUKI NDANG’ANG’A",
+        "Paul Kariuki Ndang’ang’a",
         "Peter Njoroge",
-        "DARCY L. OGADA",
+        "Darcy L. Ogada",
         "Sidney Shema",
         "Colin H. W. Jackson"
       ],
@@ -1178,12 +1507,12 @@
       "venue": "Diversity and Distributions",
       "type": "article",
       "volume": "31",
-      "pages": null,
+      "pages": "e13935",
       "openAccess": true,
       "url": "https://doi.org/10.1111/ddi.13935",
       "oaUrl": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/ddi.13935",
-      "citations": 17,
-      "abstract": "Aim Historical bird atlases provide comprehensive datasets for investigating long‐term changes in species' distribution. In the context of accelerating biodiversity loss, these datasets can lend critical insights into the state of bird distributions across broad spatio‐temporal scales and provide much‐needed information for impactful conservation. In Africa, the potential of atlas data to understand changes in avian populations remains largely untapped. Location This study mapped changes in national distribution patterns of 1088 bird species found in Kenya. Methods Tapping into one of the earliest atlas databases, this study compared Kenyan bird atlas data collected between 1970 and 1984 with recent citizen science data sourced from the Kenya Bird Map project and eBird to determine changes in ranges across 50 years. We produced maps displaying, for every 27 × 27 km square of the country, whether a species appeared, was present throughout both periods, or disappeared. We account for the change in data collection effort between the two periods by quantifying the confidence of the change for each square. Results The maps produced for each species are publicly accessible through an interactive website: https://kenyabirdtrends.co.ke/ . We found that related species tended to experience similar changes in their distribution ranges. The ranges of Palearctic migrants and scavengers declined drastically, while introduced birds experienced a significant range increase over the past 50 years. Main Conclusions This study demonstrates the potential of integrating recent citizen science data with historical atlas data to draw out the changes in range for all species at national level. The range contraction of Palearctic migrants and scavengers echoed corresponding drops in abundance at local, regional and global scales. These findings lend additional weight to the need for an increased conservation focus on migratory and scavenging birds in Kenya."
+      "citations": 19,
+      "abstract": "Aim Historical bird atlases provide comprehensive datasets for investigating long‐term changes in species' distribution. In the context of accelerating biodiversity loss, these datasets can lend critical insights into the state of bird distributions across broad spatio‐temporal scales and provide much‐needed information for impactful conservation. In Africa, the potential of atlas data to understand changes in avian populations remains largely untapped. Location This study mapped changes in national distribution patterns of 1088 bird species found in Kenya. Methods Tapping into one of the earliest atlas databases, this study compared Kenyan bird atlas data collected between 1970 and 1984 with recent citizen science data sourced from the Kenya Bird Map project and eBird to determine changes in ranges across 50 years. We produced maps displaying, for every 27 × 27 km square of the country, whether a species appeared, was present throughout both periods, or disappeared. We account for the change in data collection effort between the two periods by quantifying the confidence of the change for each square. Results The maps produced for each species are publicly accessible through an interactive website: https://kenyabirdtrends.co.ke/. We found that related species tended to experience similar changes in their distribution ranges. The ranges of Palearctic migrants and scavengers declined drastically, while introduced birds experienced a significant range increase over the past 50 years. Main Conclusions This study demonstrates the potential of integrating recent citizen science data with historical atlas data to draw out the changes in range for all species at national level. The range contraction of Palearctic migrants and scavengers echoed corresponding drops in abundance at local, regional and global scales. These findings lend additional weight to the need for an increased conservation focus on migratory and scavenging birds in Kenya."
     },
     {
       "id": "10.5281/zenodo.14191023",
@@ -1194,7 +1523,7 @@
         "Barras, Arnaud Gian",
         "Félix Liechti",
         "Raphaël Arlettaz",
-        "Nussbaumer, Raphaël"
+        "Raphaël Nussbaumer"
       ],
       "position": 4,
       "date": "2024-11-20",
@@ -1263,7 +1592,7 @@
       "openAccess": true,
       "url": "https://doi.org/10.1186/s40462-024-00495-5",
       "oaUrl": "https://movementecologyjournal.biomedcentral.com/counter/pdf/10.1186/s40462-024-00495-5",
-      "citations": 14,
+      "citations": 12,
       "abstract": "BACKGROUND: Small songbirds respond and adapt to various geographical barriers during their annual migration. Global flyways reveal the diverse migration strategies in response to different geographical barriers, among which are high-elevation plateaus. However, few studies have been focused on the largest and highest plateau in the world, the Qinghai-Tibet Plateau (QTP) which poses a significant barrier to migratory passerines. The present study explored the annual migration routes and strategies of a population of Siberian Rubythroats (Calliope calliope) that breed on the north-eastern edge of the QTP. METHODS: Over the period from 2021 to 2023, we applied light-level geolocators (13 deployed, seven recollected), archival GPS tags (45 deployed, 17 recollected), and CAnMove multi-sensor loggers (with barometer, accelerometer, thermometer, and light sensor, 20 deployed, six recollected) to adult males from the breeding population of Siberian Rubythroat on the QTP. Here we describe the migratory routes and phenology extracted or inferred from the GPS and multi-sensor logger data, and used a combination of accelerometric and barometric data to describe the elevational migration pattern, flight altitude, and flight duration. All light-level geolocators failed to collect suitable data. RESULTS: Both GPS locations and positions derived from pressure-based inference revealed that during autumn, the migration route detoured from the bee-line between breeding and wintering grounds, leading to a gradual elevational decrease. The spring route was more direct, with more flights over mountainous areas in western China. This different migration route during spring probably reflects a strategy for faster migration, which corresponds with more frequent long nocturnal migration flights and shorter stopovers during spring migration than in autumn. The average flight altitude (1856 ± 781 m above sea level) was correlated with ground elevation but did not differ between the seasons. CONCLUSIONS: Our finding indicates strong, season-dependent impact of the Qinghai-Tibet Plateau on shaping passerine migration strategies. We hereby call for more attention to the unexplored central-China flyway to extend our knowledge on the environment-migration interaction among small passerines."
     },
     {
@@ -1286,11 +1615,11 @@
       "venue": "Ecography",
       "type": "article",
       "volume": "2024",
-      "pages": null,
+      "pages": "e07107",
       "openAccess": true,
       "url": "https://doi.org/10.1111/ecog.07107",
       "oaUrl": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/ecog.07107",
-      "citations": 7,
+      "citations": 8,
       "abstract": "Every night during spring and autumn, the mass movement of migratory birds redistributes bird abundances found on the ground during the day. However, the connection between the magnitude of nocturnal migration and the resulting change in diurnal abundance remains poorly quantified. If departures and landings at the same location are balanced throughout the night, we expect high bird turnover but little change in diurnal abundance (stream‐like migration). Alternatively, migrants may move simultaneously in spatial pulses, with well‐separated areas of departure and landing that cause significant changes in the abundance of birds on the ground during the day (wave‐like migration). Here, we apply a flow model to data from weather surveillance radars (WSR) to quantify the daily fluxes of nocturnally migrating birds landing and departing from the ground, characterizing the movement and stopover of birds in a comprehensive synoptic scale framework. We corroborate our results with independent observations of the diurnal abundances of birds on the ground from eBird. Furthermore, we estimate the abundance turnover, defined as the proportion of birds replaced overnight. We find that seasonal bird migration chiefly resembles a stream where bird populations on the ground are continuously replaced by new individuals. Large areas show similar magnitudes of take‐off and landing, coupled with relatively small distances flown by birds each night, resulting in little change in bird densities on the ground. We further show that WSR‐inferred landing and take‐off fluxes predict changes in eBird‐derived abundance turnover rate and turnover in species composition. We find that the daily turnover rate of birds is 13% on average but can reach up to 50% on peak migration nights. Our results highlight that WSR networks can provide real‐time information on rapidly changing bird distributions on the ground. The flow model applied to WSR data can be a valuable tool for real‐time conservation and public engagement focused on migratory birds' daytime stopovers."
     },
     {
@@ -1310,12 +1639,33 @@
       "venue": "The Auk",
       "type": "article",
       "volume": "141",
-      "pages": null,
+      "pages": "ukae010",
       "openAccess": false,
       "url": "https://doi.org/10.1093/ornithology/ukae010",
       "oaUrl": null,
-      "citations": 21,
+      "citations": 22,
       "abstract": "Knowing the location of migratory birds throughout their annual cycle is fundamental for many questions in ornithology. Technological advances have provided several approaches, with increasing miniaturization allowing deployment on smaller and smaller birds. Here, we examine the strengths and limitations of barometric pressure geolocators (pressure tags), which have recently been shown to be extremely effective in tracking small birds (<25 g). The newly developed geolocation by pressure workflow (GeoPressureR) uses a global weather analysis dataset and hidden Markov movement model to reveal locations more accurately or continuously than can be achieved by other available light-weight devices (e.g., light-level geolocators, automated radio telemetry, and archival GPS tags). Additionally, pressure data can provide altitude information and document generally intractable flight behavior, as well as exact migratory phenologies. This new technology can be applied to important unresolved problems such as altitudinal migration, stopover site use, molt migration, vertical airspace use, and drivers of migratory flight initiation, duration, and direction. We provide an example of a pressure tag on a Swainson’s Warbler (Limnothlypis swainsonii) deployed on its breeding territory in Virginia, USA, revealing the complete story of its migration to and from Cuba, including its refined wintering site, stopover sites, and migration routes, all with precise timing. Studies relying on pressure tags are still subject to biases related to recovery of the devices for data extraction, and application to birds that exhibit extensive aerial movements (e.g., swallows and swifts) remains challenging. Widespread deployment of pressure tags could show unprecedented details of bird migration and other aspects of aerial behavior, which could benefit conservation and greatly enrich our understanding of avian movement ecology."
+    },
+    {
+      "id": "10.13140/rg.2.2.13964.88962",
+      "doi": "10.13140/rg.2.2.13964.88962",
+      "openalex": "W7236846932",
+      "title": "Kenya Bird Atlas Comparison",
+      "authors": [
+        "Raphaël Nussbaumer"
+      ],
+      "position": 1,
+      "date": "2024-01-01",
+      "year": 2024,
+      "venue": null,
+      "type": "article",
+      "volume": null,
+      "pages": null,
+      "openAccess": false,
+      "url": "https://doi.org/10.13140/rg.2.2.13964.88962",
+      "oaUrl": null,
+      "citations": 0,
+      "abstract": null
     },
     {
       "id": "10.1186/s40462-023-00381-6",
@@ -1343,7 +1693,7 @@
       "openAccess": true,
       "url": "https://doi.org/10.1186/s40462-023-00381-6",
       "oaUrl": "https://movementecologyjournal.biomedcentral.com/counter/pdf/10.1186/s40462-023-00381-6",
-      "citations": 42,
+      "citations": 43,
       "abstract": "BACKGROUND: To understand the ecology of long-distance migrant bird species, it is necessary to study their full annual cycle, including migratory routes and stopovers. This is especially important for species in high-elevation habitats that are particularly vulnerable to environmental change. Here, we investigated both local and global movements during all parts of the annual cycle in a small trans-Saharan migratory bird breeding at high elevation. METHODS: Recently, multi-sensor geolocators have opened new research opportunities in small-sized migratory organisms. We tagged Northern Wheatears Oenanthe oenanthe from the central-European Alpine population with loggers recording atmospheric pressure and light intensity. We modelled migration routes and identified stopover and non-breeding sites by correlating the atmospheric pressure measured on the birds with global atmospheric pressure data. Furthermore, we compared barrier-crossing flights with other migratory flights and studied the movement behaviour throughout the annual cycle. RESULTS: All eight tracked individuals crossed the Mediterranean Sea, using islands for short stops, and made longer stopovers in the Atlas highlands. Single non-breeding sites were used during the entire boreal winter and were all located in the same region of the Sahel. Spring migration was recorded for four individuals with similar or slightly different routes compared to autumn. Migratory flights were typically nocturnal and characterized by fluctuating altitudes, frequently reaching 2000 to 4000 m a.s.l, with a maximum of up to 5150 m. Barrier-crossing flights, i.e., over the sea and the Sahara, were longer, higher, and faster compared to flights above favourable stopover habitat. In addition, we detected two types of altitudinal movements at the breeding site. Unexpected regular diel uphill movements were undertaken from the breeding territories towards nearby roosting sites at cliffs, while regional scale movements took place in response to local meteorological conditions during the pre-breeding period. CONCLUSION: Our data inform on both local and global scale movements, providing new insights into migratory behaviour and local movements in small songbirds. This calls for a wider use of multi-sensor loggers in songbird migration research, especially for investigating both local and global movements in the same individuals."
     },
     {
@@ -1368,8 +1718,8 @@
       "openAccess": true,
       "url": "https://doi.org/10.1111/2041-210x.14082",
       "oaUrl": "https://doi.org/10.1111/2041-210x.14082",
-      "citations": 51,
-      "abstract": "Tracking technologies have widely expanded our understanding of bird migration routes, destinations and underlying strategies. However, determining the entire trajectory of small birds equipped with lightweight geolocators remains a challenge. We develop a highly optimized hidden Markov model (HMM) for reconstructing bird trajectories. The observation model is defined by pressure and, optionally, light measurements, while the movement model incorporates wind data to constrain consecutive positions based on realistic airspeeds. To reduce the computational costs associated with a large state space, we prune the HMM states and transitions based on flight and observation constraints to efficiently model the entire trajectory. The approach presented is based on a mathematically exact procedure and is fast to compute. We demonstrate how to compute (1) the most likely trajectory, (2) the marginal probability map of each stationary period, (3) simulated trajectories and (4) the wind conditions (wind support/drift) encountered by the bird during each migratory flight. We construct a version of an HMM optimized for reconstructing a bird's migration trajectory based on lightweight geolocator data. To render this approach easily accessible to researchers, we designed a dedicated R package GeoPressureR ( https://raphaelnussbaumer.com/GeoPressureR/ )."
+      "citations": 54,
+      "abstract": "Tracking technologies have widely expanded our understanding of bird migration routes, destinations and underlying strategies. However, determining the entire trajectory of small birds equipped with lightweight geolocators remains a challenge. We develop a highly optimized hidden Markov model (HMM) for reconstructing bird trajectories. The observation model is defined by pressure and, optionally, light measurements, while the movement model incorporates wind data to constrain consecutive positions based on realistic airspeeds. To reduce the computational costs associated with a large state space, we prune the HMM states and transitions based on flight and observation constraints to efficiently model the entire trajectory. The approach presented is based on a mathematically exact procedure and is fast to compute. We demonstrate how to compute (1) the most likely trajectory, (2) the marginal probability map of each stationary period, (3) simulated trajectories and (4) the wind conditions (wind support/drift) encountered by the bird during each migratory flight. We construct a version of an HMM optimized for reconstructing a bird's migration trajectory based on lightweight geolocator data. To render this approach easily accessible to researchers, we designed a dedicated R package GeoPressureR (https://raphaelnussbaumer.com/GeoPressureR/)."
     },
     {
       "id": "10.1111/2041-210x.14043",
@@ -1392,8 +1742,8 @@
       "openAccess": true,
       "url": "https://doi.org/10.1111/2041-210x.14043",
       "oaUrl": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/2041-210X.14043",
-      "citations": 59,
-      "abstract": "Over the past decades, tracking technologies have become more ubiquitous and helped uncover crucial spatiotemporal relationships in nature. In order to apply these technologies to small animals and reduce any potential adverse impact of devices, geopositioning methodologies compatible with lightweight devices are highly sought after. Measured by lightweight geolocators, atmospheric pressure provides an untapped opportunity for global geopositioning, as its natural temporal variation is unique to each location. In this study, we estimate the position of birds by comparing pressure data recorded by the geolocator with reference data from a global weather reanalysis database. The method produces a likelihood map of the position based on (1) a mask of the locations for which the ground‐level elevation matches the pressure measured by the geolocator and (2) a mismatch between the temporal time series measured by the geolocator and the reanalysis dataset. This new method is introduced step by step and applied to 16 tracks of nine long‐ and short‐distance migrant species. Using known positions of double‐tagged individuals (light and pressure data), we demonstrate that our method is almost three times more accurate than light‐based positioning with an average error of 44 km in our trials. In contrast to the traditional light‐based approach, pressure geolocation can provide useful information for short stationary periods (less than a day) and is not affected by the equinox problem nor by any shading effects due to weather or animal behaviour. To facilitate the application of the method, we developed an R package GeoPressureR , together with a user guide GeopressureManual and starting code GeoPressureTemplate . The use of pressure sensors to position animals has the potential to become widespread thanks to the combination of both affordable lightweight devices (<0.4 g) and this method to estimate position of the device precisely and accurately. In particular, such devices can now be applied to short‐distant migrants (>100 km), forest‐dwelling species, nocturnal animals and altitudinal migrants."
+      "citations": 61,
+      "abstract": "Over the past decades, tracking technologies have become more ubiquitous and helped uncover crucial spatiotemporal relationships in nature. In order to apply these technologies to small animals and reduce any potential adverse impact of devices, geopositioning methodologies compatible with lightweight devices are highly sought after. Measured by lightweight geolocators, atmospheric pressure provides an untapped opportunity for global geopositioning, as its natural temporal variation is unique to each location. In this study, we estimate the position of birds by comparing pressure data recorded by the geolocator with reference data from a global weather reanalysis database. The method produces a likelihood map of the position based on (1) a mask of the locations for which the ground‐level elevation matches the pressure measured by the geolocator and (2) a mismatch between the temporal time series measured by the geolocator and the reanalysis dataset. This new method is introduced step by step and applied to 16 tracks of nine long‐ and short‐distance migrant species. Using known positions of double‐tagged individuals (light and pressure data), we demonstrate that our method is almost three times more accurate than light‐based positioning with an average error of 44 km in our trials. In contrast to the traditional light‐based approach, pressure geolocation can provide useful information for short stationary periods (less than a day) and is not affected by the equinox problem nor by any shading effects due to weather or animal behaviour. To facilitate the application of the method, we developed an R package GeoPressureR, together with a user guide GeopressureManual and starting code GeoPressureTemplate. The use of pressure sensors to position animals has the potential to become widespread thanks to the combination of both affordable lightweight devices (<0.4 g) and this method to estimate position of the device precisely and accurately. In particular, such devices can now be applied to short‐distant migrants (>100 km), forest‐dwelling species, nocturnal animals and altitudinal migrants."
     },
     {
       "id": "10.15468/2ga3wk",
@@ -1417,7 +1767,7 @@
       "url": "https://doi.org/10.15468/2ga3wk",
       "oaUrl": "https://doi.org/10.15468/2ga3wk",
       "citations": 1,
-      "abstract": "This dataset contains the digitized bird atlas data from \"A Bird Atlas of Kenya\" (Lewis & Pomeroy, 1989) (DOI: 10.1201/9781315136264). It consists of the breeding code (presence, probable or confirmed) for all species on a quarter degree square map of Kenya for two periods: pre-atlas (up to 1970) and during the atlas (1970-1984).The code used to generate this dataset is available at https://github.com/Rafnuss/Digitization-of-A-Bird-Atlas-of-Kenya. You can download this dataset as an excel format on here"
+      "abstract": "This dataset contains the digitized bird atlas data from \"A Bird Atlas of Kenya\" (Lewis & Pomeroy, 1989) (DOI: 10.1201/9781315136264). It consists of the breeding code (presence, probable or confirmed) for all species on a quarter degree square map of Kenya for two periods: pre-atlas (up to 1970) and during the atlas (1970-1984). The code used to generate this dataset is available at https://github.com/Rafnuss/Digitization-of-A-Bird-Atlas-of-Kenya. You can download this dataset as an excel format on here"
     },
     {
       "id": "10.1002/ece3.9146",
@@ -1440,7 +1790,7 @@
       "openAccess": true,
       "url": "https://doi.org/10.1002/ece3.9146",
       "oaUrl": "https://doi.org/10.1002/ece3.9146",
-      "citations": 20,
+      "citations": 24,
       "abstract": "Wind has a significant yet complex effect on bird migration speed. With prevailing south wind, overall migration is generally faster in spring than in autumn. However, studies on the difference in airspeed between seasons have shown contrasting results so far, in part due to their limited geographical or temporal coverage. Using the first full-year weather radar data set of nocturnal bird migration across western Europe together with wind speed from reanalysis data, we investigate variation of airspeed across season. We additionally expand our analysis of ground speed, airspeed, wind speed, and wind profit variation across time (seasonal and daily) and space (geographical and altitudinal). Our result confirms that wind plays a major role in explaining both temporal and spatial variabilities in ground speed. The resulting airspeed remains relatively constant at all scales (daily, seasonal, geographically and altitudinally). We found that spring airspeed is overall 5% faster in Spring than autumn, but we argue that this number is not significant compared to the biases and limitation of weather radar data. The results of the analysis can be used to further investigate birds' migratory strategies across space and time, as well as their energy use."
     },
     {
@@ -1468,8 +1818,8 @@
       "pages": "881–890",
       "openAccess": true,
       "url": "https://doi.org/10.1007/s10336-022-02000-4",
-      "oaUrl": "https://link.springer.com/content/pdf/10.1007/s10336-022-02000-4.pdf",
-      "citations": 14,
+      "oaUrl": "https://researchportal.unamur.be/en/publications/e78b5c71-27f8-4c83-bfd1-be0fd8c9d93e",
+      "citations": 16,
       "abstract": null
     },
     {
@@ -1551,7 +1901,7 @@
       "openAccess": true,
       "url": "https://doi.org/10.1175/bams-d-21-0196.1",
       "oaUrl": "https://journals.ametsoc.org/downloadpdf/journals/bams/103/4/BAMS-D-21-0196.1.pdf",
-      "citations": 14,
+      "citations": 16,
       "abstract": "Weather radar networks have great potential for continuous and long-term monitoring of aerial biodiversity of birds, bats, and insects. Biological data from weather radars can support ecological research, inform conservation policy development and implementation, and increase the public’s interest in natural phenomena such as migration. Weather radars are already used to study animal migration, quantify changes in populations, and reduce aerial conflicts between birds and aircraft. Yet efforts to establish a framework for the broad utilization of operational weather radar for biodiversity monitoring are at risk without suitable data policies and infrastructure in place. In Europe, communities of meteorologists and ecologists have made joint efforts toward sharing and standardizing continent-wide weather radar data. These efforts are now at risk as new meteorological data exchange policies render data useless for biodiversity monitoring. In several other parts of the world, weather radar data are not even available for ecological research. We urge policy makers, funding agencies, and meteorological organizations across the world to recognize the full potential of weather radar data. We propose several actions that would ensure the continued capability of weather radar networks worldwide to act as powerful tools for biodiversity monitoring and research."
     },
     {
@@ -1587,9 +1937,9 @@
       ]
     },
     {
-      "id": "10.15468/p4wacc",
-      "doi": "10.15468/p4wacc",
-      "openalex": "W6943420287",
+      "id": "10.48580/d4wc",
+      "doi": "10.48580/d4wc",
+      "openalex": "W7128634342",
       "title": "An Initial Checklist of Mammals of the A Rocha Dakatcha Nature Reserve, Kenya, 2022",
       "authors": [
         "Lennox Kirao",
@@ -1603,15 +1953,18 @@
       "position": 2,
       "date": "2022-01-01",
       "year": 2022,
-      "venue": "GBIF",
+      "venue": "Catalogue of Life",
       "type": "dataset",
       "volume": null,
       "pages": null,
       "openAccess": true,
-      "url": "http://ipt.museums.or.ke/ipt/resource?r=mammals_ardnr",
-      "oaUrl": "http://ipt.museums.or.ke/ipt/resource?r=mammals_ardnr",
+      "url": "https://doi.org/10.48580/d4wc",
+      "oaUrl": "https://doi.org/10.48580/d4wc",
       "citations": 0,
-      "abstract": "This dataset is produced from 26 records of mammals found in the A Rocha Dakatcha Nature Reserve (ARDNR) general area that are collated from a variety of sources between 2019 and 2021.Much of this has come from camera trap surveying but there are also some observation records which have been verified together with other photographic or specimen evidence."
+      "abstract": null,
+      "alternateDois": [
+        "10.15468/p4wacc"
+      ]
     },
     {
       "id": "10.15468/vqb2zs",
@@ -1636,134 +1989,6 @@
       "oaUrl": "https://doi.org/10.15468/vqb2zs",
       "citations": 0,
       "abstract": "From 1 May 2020 to 15 September 2021, entomologist Mike Clifton (MK), assisted by James Apolloh (JA), conducted a standardized butterfly survey at the A Rocha Kenya Conservation Centre. They followed a 1km transect three times a day, counting all individual butterflies encountered. The resulting dataset consists of 12 631 entries over 905 surveys, counted over a total of 492 hours. A total of 45 908 individual butterflies were counted consisting of 129 taxons (114 species, 14 genus, 2 families)."
-    },
-    {
-      "id": "10.48580/dgw64",
-      "doi": "10.48580/dgw64",
-      "openalex": "W7125399580",
-      "title": "Catalogue of Life",
-      "authors": [
-        "Olaf Bánki",
-        "Yury Roskov",
-        "Markus Döring",
-        "Geoff Ower",
-        "Diana Hernández-Robles",
-        "Camila Andrea Plata Corredor",
-        "Thomas Stjernegaard Jeppesen",
-        "Ari Örn",
-        "Thomas Pape",
-        "Donald Hobern",
-        "Stephen Thomas Garnett",
-        "Holly Little",
-        "R. Edward DeWalt",
-        "J. R. Miller",
-        "Thomas M. Orrell",
-        "Rolf Aalbu",
-        "John Abbott",
-        "Cristina Abreu",
-        "Arturo Acero P.",
-        "Orlando A. Acevedo-Charry",
-        "Tim Adriaens",
-        "Carlos Aedo",
-        "E. Aescht",
-        "Donat Agosti",
-        "Henry D. Agudelo‐Zamora",
-        "Wolfgang Ahlmer",
-        "Shane T. Ahyong",
-        "Mohammad Akhoundi",
-        "Cristián Aldea",
-        "David J. Alderman",
-        "Sara N. Alexander",
-        "Miguel A. Alonso-Zarazaga",
-        "Belinda Alvarez",
-        "Natalia Borisovna Ananjeva",
-        "Pauline Anastasiu",
-        "Andrey José de Andrade",
-        "Giovani Carlos Andrella",
-        "Marilyn Anions",
-        "Anonymus",
-        "Lucas Silveira Antonietto",
-        "Claudia Arango",
-        "Μαργαρίτα Αριανούτσου",
-        "Emmanuel Arriaga‐Varela",
-        "Tom Artois",
-        "Oscar Ascuntar-Osnas",
-        "Margoth Atahuachi Burgos",
-        "Stephen Douglas Atkinson",
-        "John J. Atwood",
-        "Sylvie Augustin",
-        "Jorge Enrique Avendaño",
-        "Jorge Enrique Avendaño C.",
-        "Sven Bacher",
-        "Maria Backlund",
-        "Ângela Lúcia Bagnatori Sartori",
-        "Nicolas Bailly",
-        "Joaquín Baixeras",
-        "E. C. S. Baker",
-        "Anoop Puthuparambil Balan",
-        "Emilio Balletto",
-        "Rammohan R. Balusu",
-        "Roger Bamber",
-        "Subir Bandyopadhyay",
-        "H. Barber-James",
-        "Rafael Barbosa Pinto",
-        "Russell Barrett",
-        "Mayelis M. Barros-Barrios",
-        "L. Bartolozzi",
-        "I. Bartsch",
-        "Albert Baya",
-        "Corina Başnou",
-        "George Beccaloni",
-        "Jean‐Nicolas Beisel",
-        "C. L. Bellamy",
-        "Denise Bellan‐Santini",
-        "P.F. Bellinger",
-        "Beatriz S Beltrán León",
-        "Yair Ben-Dov",
-        "Laurance Benichou",
-        "Humberto A. Berlanga",
-        "MARÍA FERNANDA BERMÚDEZ HIGINIO",
-        "James P. Bernot",
-        "Sandro Bertolino",
-        "Julius Beta",
-        "Gabriel Biffi",
-        "Isabel Blasco-Costa",
-        "Theo Blick",
-        "James S. Boatwright",
-        "Phil Bock",
-        "Juan David Bogotá‐Gregory",
-        "Barry Bolton",
-        "Laura Bonesi",
-        "Leonardo M. Borges",
-        "Paulo A. V. Borges",
-        "Roseli Bortoluzzi",
-        "Robert L. Bossard",
-        "Cornelio Andrés Bota-Sierra",
-        "Juan Pablo Botero",
-        "Patrice Bouchard",
-        "Nicole Boury‐Esnault",
-        "Yves Bousquet"
-      ],
-      "position": null,
-      "date": "2022-01-01",
-      "year": 2022,
-      "venue": "Catalogue of Life",
-      "type": "dataset",
-      "volume": null,
-      "pages": null,
-      "openAccess": true,
-      "url": "https://doi.org/10.48580/d397.v61",
-      "oaUrl": "https://doi.org/10.48580/d397.v61",
-      "citations": 50,
-      "abstract": null,
-      "alternateDois": [
-        "10.48580/dgvtg",
-        "10.48580/dgy8b",
-        "10.48580/dgwnl",
-        "10.48580/dgxbb",
-        "10.48580/dgxjw",
-        "10.48580/dgwv9"
-      ]
     },
     {
       "id": "10.5751/jfo-00113-930208",
@@ -1854,7 +2079,7 @@
       "pages": null,
       "openAccess": true,
       "url": "https://zenodo.org/record/5018395",
-      "oaUrl": "https://zenodo.org/record/5018395",
+      "oaUrl": "https://doi.org/10.5281/zenodo.5018394",
       "citations": 0,
       "abstract": "Simulation generated"
     },
@@ -1901,7 +2126,7 @@
       "pages": null,
       "openAccess": true,
       "url": "https://zenodo.org/record/4841189",
-      "oaUrl": "https://zenodo.org/record/4841189",
+      "oaUrl": "https://doi.org/10.5281/zenodo.4841188",
       "citations": 0,
       "abstract": "This dataset contains all the codes and data used for 10.3390/rs11192233, [doi RSJI] and github page rafnuss-postdoc.github.io/BMM/2018). The identical code is available on Github (Rafnuss-PostDoc/BMM/2018). But because of its size, most data are not available on Github. The cleaned vertical profile have been published in .json files at 10.5281/zenodo.3610184."
     },
@@ -1926,7 +2151,7 @@
       "openAccess": true,
       "url": "https://doi.org/10.3390/rs13101989",
       "oaUrl": "https://www.mdpi.com/2072-4292/13/10/1989/pdf?version=1622433055",
-      "citations": 21,
+      "citations": 22,
       "abstract": "Recent and archived data from weather radar networks are extensively used for the quantification of continent-wide bird migration patterns. While the process of discriminating birds from weather signals is well established, insect contamination is still a problem. We present a simple method combining two Doppler radar products within a Gaussian mixture model to estimate the proportions of birds and insects within a single measurement volume, as well as the density and speed of birds and insects. This method can be applied to any existing archives of vertical bird profiles, such as the European Network for the Radar surveillance of Animal Movement repository, with no need to recalculate the huge amount of original polar volume data, which often are not available."
     },
     {
@@ -1946,7 +2171,7 @@
       "pages": null,
       "openAccess": true,
       "url": "https://zenodo.org/record/4692954",
-      "oaUrl": "https://zenodo.org/record/4692954",
+      "oaUrl": "https://doi.org/10.5281/zenodo.4692953",
       "citations": 0,
       "abstract": "This dataset contains all codes and data used in the study of bird migration modeling (see publication 10.3390/rs11192233 and github page rafnuss-postdoc.github.io/BMM/2016). The identical code is available on Github (Rafnuss-PostDoc/BMM/2016). But because of its size, most data are not available on the Github. The cleaned vertical profile have been published in .json file at 10.5281/zenodo.3243396, and the interpolated maps as .csv file at 10.5281/zenodo.3243465."
     },
@@ -1983,8 +2208,8 @@
       "openAccess": true,
       "url": "https://doi.org/10.1126/science.abi4680",
       "oaUrl": "https://handle.uba.uva.nl/personal/pure/en/publications/weather-radars-role-in-biodiversity-monitoring(89bf27b7-fa8e-48f9-94a3-d27cfbcaf869).html",
-      "citations": 22,
-      "abstract": "Biodiversity is changing at an unprecedented rate, and long-term monitoring is key to quantifying these changes and identifying their drivers (1, 2). Weather radars are an essential tool for meeting these goals. However, recent policy changes make vital data unavailable. Data policy should be adjusted to take into account the broad role that weather radars play beyond meteorology.In addition to providing essential meteorological data for weather forecasts, flood risk planning, storm warnings, and atmospheric and climatological research (3, 4), weather radars detect trillions of insects, bats, and birds in the air (5, 6). By collecting such data, they could provide an unrecognized service to society: long-term standardized monitoring of aerial biomass flows (7). In the United States, weather radar data have already been used at a continental scale for these purposes (6, 8). However, similar efforts in Europe (9, 10) are now fundamentally threatened.The Operational Programme for the Exchange of Weather Radar Information (OPERA) coordinates the exchange of radar data among European national meteorological services (11). It serves as a central hub for accessing weather radar data in Europe, allowing those in search of data to make one request instead of contacting each meteorological service separately. However, because of budget cuts and resulting prioritization of meteorological products, OPERA now requests that national meteorological services submit cleaned rather than uncleaned polar volume radar data (12). Uncleaned radar data include both meteorological and biological signals, whereas cleaned data exclude biological signals."
+      "citations": 25,
+      "abstract": "Biodiversity is changing at an unprecedented rate, and long-term monitoring is key to quantifying these changes and identifying their drivers (1, 2). Weather radars are an essential tool for meeting these goals. However, recent policy changes make vital data unavailable. Data policy should be adjusted to take into account the broad role that weather radars play beyond meteorology."
     },
     {
       "id": "10.15468/9hs9vv",
@@ -2010,7 +2235,7 @@
       "url": "https://doi.org/10.15468/9hs9vv",
       "oaUrl": "https://doi.org/10.15468/9hs9vv",
       "citations": 1,
-      "abstract": "Since 2000, A Rocha Kenya has been monitoring waterbirds on a regular basis at two key sites on the coast of Kenya: Sabaki River Mouth (3°10'03.4\"S 40°08'41.7\"E) and Mida Creek (3°20'07.2\"S 39°58'26.4\"E).The dataset includes 306 surveys (145 at Mida Creek and 161 at Sabaki River Mouth), 121 recorded taxa, 9,028 observations, and 1,115,428 individuals counted.Objectives of the monitoring are to track waterbird populations at two key migratory stopover and non-breeding sites, assess short- and long-term trends in wader populations, describe seasonal patterns in migrant arrival and departure, and study the effects of climate change, habitat change, and human disturbance.This dataset is published as a Darwin Core Archive using a sampling event dataset type.The metadata and data are generated from the field spreadsheet with two Quarto scripts: script/01_data_checks.qmd checks the source data, and script/02_export_outputs.qmd exports the Darwin Core files, EML metadata, and dashboard JSON files.The repository is available at https://github.com/A-Rocha-Kenya/Waterbird-counts-Sabaki-Mida/ and the project website is available at https://a-rocha-kenya.github.io/Waterbird-counts-Sabaki-Mida/.Event table fields: eventID, samplingProtocol, sampleSizeValue, sampleSizeUnit, samplingEffort, eventDate, eventTime, locationID, continent, country, countryCode, county, locality, decimalLatitude, decimalLongitude, geodeticDatum, footprintWKT, footprintSRS, dynamicProperties.Occurrence table fields: basisOfRecord, eventID, occurrenceID, individualCount, taxonID, scientificName, scientificNameAuthorship, kingdom, phylum, class, order, family, genus, taxonRank, vernacularName, occurrenceRemarks.The counts are organized by A Rocha Kenya. The list of participants in the surveys is incomplete and includes staff members, scribes, and volunteers who contributed to the long-term monitoring effort."
+      "abstract": "Since 2000, A Rocha Kenya has been monitoring waterbirds on a regular basis at two key sites on the coast of Kenya: Sabaki River Mouth (3°10'03.4\"S 40°08'41.7\"E) and Mida Creek (3°20'07.2\"S 39°58'26.4\"E). The dataset includes 306 surveys (145 at Mida Creek and 161 at Sabaki River Mouth), 121 recorded taxa, 9,028 observations, and 1,115,428 individuals counted. Objectives of the monitoring are to track waterbird populations at two key migratory stopover and non-breeding sites, assess short- and long-term trends in wader populations, describe seasonal patterns in migrant arrival and departure, and study the effects of climate change, habitat change, and human disturbance. This dataset is published as a Darwin Core Archive using a sampling event dataset type. The metadata and data are generated from the field spreadsheet with two Quarto scripts: script/01_data_checks.qmd checks the source data, and script/02_export_outputs.qmd exports the Darwin Core files, EML metadata, and dashboard JSON files. The repository is available at https://github.com/A-Rocha-Kenya/Waterbird-counts-Sabaki-Mida/ and the project website is available at https://a-rocha-kenya.github.io/Waterbird-counts-Sabaki-Mida/.Event table fields: eventID, samplingProtocol, sampleSizeValue, sampleSizeUnit, samplingEffort, eventDate, eventTime, locationID, continent, country, countryCode, county, locality, decimalLatitude, decimalLongitude, geodeticDatum, footprintWKT, footprintSRS, dynamicProperties. Occurrence table fields: basisOfRecord, eventID, occurrenceID, individualCount, taxonID, scientificName, scientificNameAuthorship, kingdom, phylum, class, order, family, genus, taxonRank, vernacularName, occurrenceRemarks. The counts are organized by A Rocha Kenya. The list of participants in the surveys is incomplete and includes staff members, scribes, and volunteers who contributed to the long-term monitoring effort."
     },
     {
       "id": "10.15468/jwnu2e",
@@ -2032,7 +2257,7 @@
       "openAccess": true,
       "url": "https://doi.org/10.15468/jwnu2e",
       "oaUrl": "https://doi.org/10.15468/jwnu2e",
-      "citations": 0,
+      "citations": 1,
       "abstract": "The initial goal of these surveys was to collect information about the location of Mangrove Kingfishers (Halcyon senegaloides) for a geolocator study. However, as surveys provided richer information, it was decided to publish this dataset on its own. Each survey refers to a complete presence-only species list (called “event” in the dataset), each recorded over ~1km and during ~1hr. Four surveys were performed successively over a morning from 6am to 10am covering a transect. Each of the 23 transects was repeated once a month (grouping called “session”) from May 2020 to May 2021. The study area covers the habitat between Arabuko-Sokoke Forest and Mida Creek. Surveys were collected by bird guides from the area (Daniel Kazungu, Juma Badi, Kibwana Ali, Saddam Kailo and Mohammed Ali) and organized by Kirao Lennox, Raphaël Nussbaumer and Colin Jackson from A Rocha Kenya. Summary statistics: 23 transects, 11 sessions: 11, 873 events (surveys): 873, 29'195 occurrences (sightings), 217 species."
     },
     {
@@ -2074,15 +2299,15 @@
         "Klaus Holliger"
       ],
       "position": 1,
-      "date": "2020-02-04",
+      "date": "2020-02-06",
       "year": 2020,
       "venue": "Geophysical Journal International",
       "type": "article",
       "volume": "221",
       "pages": "2184–2200",
-      "openAccess": false,
+      "openAccess": true,
       "url": "https://doi.org/10.1093/gji/ggaa072",
-      "oaUrl": null,
+      "oaUrl": "https://espace.inrs.ca/id/eprint/10347/1/P3741.pdf",
       "citations": 3,
       "abstract": "Bayesian sequential simulation (BSS) is a geostastistical technique, which uses a secondary variable to guide the stochastic simulation of a primary variable. As such, BSS has proven significant promise for the integration of disparate hydrogeophysical data sets characterized by vastly differing spatial coverage and resolution of the primary and secondary variables. An inherent limitation of BSS is its tendency to underestimate the variance of the simulated fields due to the smooth nature of the secondary variable. Indeed, in its classical form, the method is unable to account for this smoothness because it assumes independence of the secondary variable with regard to neighbouring values of the primary variable. To overcome this limitation, we have modified the Bayesian updating with a log-linear pooling approach, which allows us to account for the inherent interdependence between the primary and the secondary variables by adding exponential weights to the corresponding probabilities. The proposed method is tested on a pertinent synthetic hydrogeophysical data set consisting of surface-based electrical resistivity tomography (ERT) data and local borehole measurements of the hydraulic conductivity. Our results show that, compared to classical BSS, the proposed log-linear pooling method using equal constant weights for the primary and secondary variables enhances the reproduction of the spatial statistics of the stochastic realizations, while maintaining a faithful correspondence with the geophysical data. Significant additional improvements can be achieved by optimizing the choice of these constant weights. We also explore a dynamic adaptation of the weights during the course of the simulation process, which provides valuable insights into the optimal parametrization of the proposed log-linear pooling approach. The results corroborate the strategy of selectively emphasizing the probabilities of the secondary and primary variables at the very beginning and for the remainder of the simulation process, respectively."
     },
@@ -2130,7 +2355,7 @@
       "openAccess": true,
       "url": "https://doi.org/10.3390/rs11192233",
       "oaUrl": "https://www.mdpi.com/2072-4292/11/19/2233/pdf?version=1569756227",
-      "citations": 31,
+      "citations": 32,
       "abstract": "Quantifying nocturnal bird migration at high resolution is essential for (1) understanding the phenology of migration and its drivers, (2) identifying critical spatio-temporal protection zones for migratory birds, and (3) assessing the risk of collision with artificial structures. We propose a tailored geostatistical model to interpolate migration intensity monitored by a network of weather radars. The model is applied to data collected in autumn 2016 from 69 European weather radars. To validate the model, we performed a cross-validation and also compared our interpolation results with independent measurements of two bird radars. Our model estimated bird densities at high resolution (0.2° latitude–longitude, 15 min) and assessed the associated uncertainty. Within the area covered by the radar network, we estimated that around 120 million birds were simultaneously in flight (10–90 quantiles: 107–134). Local estimations can be easily visualized and retrieved from a dedicated interactive website. This proof-of-concept study demonstrates that a network of weather radar is able to quantify bird migration at high resolution and accuracy. The model presented has the ability to monitor population of migratory birds at scales ranging from regional to continental in space and daily to yearly in time. Near-real-time estimation should soon be possible with an update of the infrastructure and processing software."
     },
     {
@@ -2157,7 +2382,7 @@
       "url": "https://figshare.com/articles/Interpolated_maps_of_bird_density_and_flight_vector_over_Europe/11529414",
       "oaUrl": "https://figshare.com/articles/Interpolated_maps_of_bird_density_and_flight_vector_over_Europe/11529414",
       "citations": 1,
-      "abstract": "This dataset contains the interpolated values of bird density and bird flight speed (N-S and E-W) resulting from the methodology presented in [reference].The methodology is explained in less detail at rafnuss-postdoc.github.io/BMM. The resulting interpolation is a probability distribution (define the probability of each value to occurs). Only the median, quantile 10 and 90 are given in this file. The spatio-temporal grid has a resolution of 0.2° in latitude (43°-68°) and longitude (-5°-30°) and 15 minutes in time (19 September to 10 October 2016), resulting in 127x176x2017 nodes. Over this large data cube, the estimation are only computed at the nodes located (1) over land, (2) within 200km of the nearest radar and (3) during nighttime. The same dataset can be visualised on a dedicated web interface: www.bmm.raphaelnussbaumer.com and data can be queried on a API (documentation). The csv file is structured as a table with the following columns: density_estimation: Median bird density [bird/km^2] (quantile 50) density_quantile10: Quantile 10 of bird density [bird/km^2] density_quantile90: Quantile 90 of bird density [bird/km^2] speedu_estimation: Mean bird speed east(+)/west(-) [m/s] speedu_std: Standard deviation of bird speed east(+)/west(-) [m/s] speedv_estimation: Mean bird speed north(+)/south(-) [m/s] speedv_std: Standard deviation of bird speed north(+)/south(-) [m/s] latitude longitude time"
+      "abstract": "This dataset contains the interpolated values of bird density and bird flight speed (N-S and E-W) resulting from the methodology presented in [reference]. The methodology is explained in less detail at rafnuss-postdoc.github.io/BMM. The resulting interpolation is a probability distribution (define the probability of each value to occurs). Only the median, quantile 10 and 90 are given in this file. The spatio-temporal grid has a resolution of 0.2° in latitude (43°-68°) and longitude (-5°-30°) and 15 minutes in time (19 September to 10 October 2016), resulting in 127x176x2017 nodes. Over this large data cube, the estimation are only computed at the nodes located (1) over land, (2) within 200km of the nearest radar and (3) during nighttime. The same dataset can be visualised on a dedicated web interface: www.bmm.raphaelnussbaumer.com and data can be queried on a API (documentation). The csv file is structured as a table with the following columns: density_estimation: Median bird density [bird/km^2] (quantile 50) density_quantile10: Quantile 10 of bird density [bird/km^2] density_quantile90: Quantile 90 of bird density [bird/km^2] speedu_estimation: Mean bird speed east(+)/west(-) [m/s] speedu_std: Standard deviation of bird speed east(+)/west(-) [m/s] speedv_estimation: Mean bird speed north(+)/south(-) [m/s] speedv_std: Standard deviation of bird speed north(+)/south(-) [m/s] latitude longitude time"
     },
     {
       "id": "10.5281/zenodo.3243396",
@@ -2180,7 +2405,7 @@
       "url": "https://figshare.com/articles/Vertical_profiles_and_integrated_time_series_of_bird_density_and_flight_speed_vector_19_09_2016-10_10_2016_/11529567",
       "oaUrl": "https://figshare.com/articles/Vertical_profiles_and_integrated_time_series_of_bird_density_and_flight_speed_vector_19_09_2016-10_10_2016_/11529567",
       "citations": 1,
-      "abstract": "Description This dataset contains the vertical profiles and integrated time series of bird density and flight speed (NS and EW) used in Nussbaumer (2019) [open access: https://www.mdpi.com/2072-4292/11/19/2233]. Data are stored in a JavaScript Object Notation (JSON) file for each radar, with the following structure: { \"name\" : \"bejab\", //code name of the radar (http://eumetnet.eu/wp-content/themes/aeron-child/observations-programme/current-activities/opera/database/OPERA_Database/index.html) \"lat\" : 51.1917, //Latitude \"lon\" : 3.0642, //Longitude \"height\" : 50, //Height of the radar antenna [m] a.s.l. \"maxrange\" : 25, //Maximum range [km] used for profile \"alt\" : [100, 300,...], \"time\" : [\"19-Sep-2016 00:00:00\", \"19-Sep-2016 00:05:00\",...], \"dens\" : [[...],...], //Vertical profile of bird density [1/km3] \"u\" : [[...],...], //Vertical profile of bird flight speed in East(+)/West(-) [m/s] \"v\" : [[...],...], //Vertical profile of bird flight speed in North(+)/South(-) [m/s] \"denss\" : [...], //Integrated profile of bird density [1/km2] \"us\" : [...], //Integrated profile of bird flight speed in East(+)/West(-) [m/s] \"vs\" : [...], //Integrated profile of bird flight speed in North(+)/South(-) [m/s] } Procedure The raw data are downloaded on the ENRAM repository,( see Dokter (2011) and (2019) for more details) and processed according to the procedure described below. Of the 84 radars contributing data during the study period, 11 radars are discarded because of their poor quality due to S-band radar type, poor processing or large gaps (temporal or altitude cut). The same radars were removed in Nilsson et al. (2019).In addition, the 4 radars from Bulgaria and Portugal were excluded because of their geographic isolation. The full vertical profile was discarded when rain was present at any altitude bin. A dedicated MATLAB GUI was used to visualise the data and manually set bird densities to “not-a-number” in such cases. Zones of high bird densities can sometimes be incorrectly eliminated in the raw data. To address this, Nilsson et al. (2019) excluded problematic time or height ranges from the data. Here, in order to keep as much data as possible, the data was manually edited to replace erroneous data either with “not-a-number”, or by cubic interpolation using the dedicated MATLAB GUI. Due to ground scattering,the lower altitude layers are sometimes contaminated by errors or excluded in the raw data. We vertically interpolated bird density by copying the first layer without error into to the lower ones. This approach is relatively conservative as bird migration intensity usually decreases with height in the absence of obstacles, and more so in autumn (Bruderer, 2018) The vertical profiles are vertically integrated from the radar altitude and up to 5000 m asl. The data recorded during daytime are excluded. Daytime is defined at each radar by the civil dawn and dusk (6° below horizon). Finally, the data of 10 radars with high temporal resolution (5-10minutes) was down-sampled to 15 minutes to preserve a balanced representation of each radar. The resulting cleaned vertical-integrated time series of nocturnal bird density can be viewed in vp_corrected.zip. More details and illustrations are available in Nussbaumer (2019) [open access: https://www.mdpi.com/2072-4292/11/19/2233], Acknowledgement We acknowledge the European Operational Program for Exchange of Weather Radar Information (EUMETNET/OPERA) for providing access to European radar data, faciliated through a research-only license agreement between EUMETNET/OPERA members and ENRAM. References Bruderer, B.; Liechti, F. Variation in density and height distribution of nocturnal migration in the south of israel. Israel Journal of Zoology 1995, 41, 477–487. doi:10.1080/00212210.1995.10688815. Dokter A. M. , F. Liechti, H. Stark, L. Delobbe, P. Tabary, and I. Holleman, “Bird migration flight altitudes studied by a network of operational weather radars,” J. R. Soc. Interface, vol. 8, no. 54, pp. 30–43, Jan. 2011. doi:10.1098/rsif.2010.0116 Dokter A. M. , P. Desmet, J. H. Spaaks, S. van Hoey, L. Veen, L. Verlinden, C. Nilsson, G. Haase, H. Leijnse, A. Farnsworth, W. Bouten, and J. Shamoun‐Baranes, “bioRad: biological analysis and visualization of weather radar data,” Ecography (Cop.)., vol. 42, no. 5, pp. 852–860, May 2019. doi: 10.1111/ecog.04028 Nilsson, C.; Dokter, A.M.; Verlinden, L.; Shamoun-Baranes, J.; Schmid, B.; Desmet, P.; Bauer, S.; Chapman, J.; Alves, J.A.; Stepanian, P.M.; Sapir, N.;Wainwright, C.; Boos, M.; Górska, A.; Menz, M.H.M.; Rodrigues, P.; Leijnse, H.; Zehtindjiev, P.; Brabant, R.; Haase, G.; Weisshaupt, N.; Ciach, M.; Liechti, F. Revealing patterns of nocturnal migration using the European weather radar network. Ecography 2019, 42, 876–886. doi:10.1111/ecog.04003. Nussbaumer R., L. Benoit, G. Mariethoz, F. Liechti, S. Bauer, and B. Schmid, “A Geostatistical Approach to Estimate High Resolution Nocturnal Bird Migration Densities from a Weather Radar Network,” Remote Sens., vol. 11, no. 19, p. 2233, Sep. 2019. doi: 10.3390/rs11192233"
+      "abstract": "Description This dataset contains the vertical profiles and integrated time series of bird density and flight speed (NS and EW) used in Nussbaumer (2019) [open access: https://www.mdpi.com/2072-4292/11/19/2233]. Data are stored in a JavaScript Object Notation (JSON) file for each radar, with the following structure: { \"name\" : \"bejab\", //code name of the radar (http://eumetnet.eu/wp-content/themes/aeron-child/observations-programme/current-activities/opera/database/OPERA_Database/index.html) \"lat\" : 51.1917, //Latitude \"lon\" : 3.0642, //Longitude \"height\" : 50, //Height of the radar antenna [m] a.s.l. \"maxrange\" : 25, //Maximum range [km] used for profile \"alt\" : [100, 300,...], \"time\" : [\"19-Sep-2016 00:00:00\", \"19-Sep-2016 00:05:00\",...], \"dens\" : [[...],...], //Vertical profile of bird density [1/km3] \"u\" : [[...],...], //Vertical profile of bird flight speed in East(+)/West(-) [m/s] \"v\" : [[...],...], //Vertical profile of bird flight speed in North(+)/South(-) [m/s] \"denss\" : [...], //Integrated profile of bird density [1/km2] \"us\" : [...], //Integrated profile of bird flight speed in East(+)/West(-) [m/s] \"vs\" : [...], //Integrated profile of bird flight speed in North(+)/South(-) [m/s] } Procedure The raw data are downloaded on the ENRAM repository,( see Dokter (2011) and (2019) for more details) and processed according to the procedure described below. Of the 84 radars contributing data during the study period, 11 radars are discarded because of their poor quality due to S-band radar type, poor processing or large gaps (temporal or altitude cut). The same radars were removed in Nilsson et al. (2019). In addition, the 4 radars from Bulgaria and Portugal were excluded because of their geographic isolation. The full vertical profile was discarded when rain was present at any altitude bin. A dedicated MATLAB GUI was used to visualise the data and manually set bird densities to “not-a-number” in such cases. Zones of high bird densities can sometimes be incorrectly eliminated in the raw data. To address this, Nilsson et al. (2019) excluded problematic time or height ranges from the data. Here, in order to keep as much data as possible, the data was manually edited to replace erroneous data either with “not-a-number”, or by cubic interpolation using the dedicated MATLAB GUI. Due to ground scattering,the lower altitude layers are sometimes contaminated by errors or excluded in the raw data. We vertically interpolated bird density by copying the first layer without error into to the lower ones. This approach is relatively conservative as bird migration intensity usually decreases with height in the absence of obstacles, and more so in autumn (Bruderer, 2018) The vertical profiles are vertically integrated from the radar altitude and up to 5000 m asl. The data recorded during daytime are excluded. Daytime is defined at each radar by the civil dawn and dusk (6° below horizon). Finally, the data of 10 radars with high temporal resolution (5-10minutes) was down-sampled to 15 minutes to preserve a balanced representation of each radar. The resulting cleaned vertical-integrated time series of nocturnal bird density can be viewed in vp_corrected.zip. More details and illustrations are available in Nussbaumer (2019) [open access: https://www.mdpi.com/2072-4292/11/19/2233], Acknowledgement We acknowledge the European Operational Program for Exchange of Weather Radar Information (EUMETNET/OPERA) for providing access to European radar data, faciliated through a research-only license agreement between EUMETNET/OPERA members and ENRAM. References Bruderer, B.; Liechti, F. Variation in density and height distribution of nocturnal migration in the south of israel. Israel Journal of Zoology 1995, 41, 477–487. doi:10.1080/00212210.1995.10688815. Dokter A. M. , F. Liechti, H. Stark, L. Delobbe, P. Tabary, and I. Holleman, “Bird migration flight altitudes studied by a network of operational weather radars,” J. R. Soc. Interface, vol. 8, no. 54, pp. 30–43, Jan. 2011. doi:10.1098/rsif.2010.0116 Dokter A. M. , P. Desmet, J. H. Spaaks, S. van Hoey, L. Veen, L. Verlinden, C. Nilsson, G. Haase, H. Leijnse, A. Farnsworth, W. Bouten, and J. Shamoun‐Baranes, “bioRad: biological analysis and visualization of weather radar data,” Ecography (Cop.)., vol. 42, no. 5, pp. 852–860, May 2019. doi: 10.1111/ecog.04028 Nilsson, C.; Dokter, A.M.; Verlinden, L.; Shamoun-Baranes, J.; Schmid, B.; Desmet, P.; Bauer, S.; Chapman, J.; Alves, J.A.; Stepanian, P.M.; Sapir, N.;Wainwright, C.; Boos, M.; Górska, A.; Menz, M.H.M.; Rodrigues, P.; Leijnse, H.; Zehtindjiev, P.; Brabant, R.; Haase, G.; Weisshaupt, N.; Ciach, M.; Liechti, F. Revealing patterns of nocturnal migration using the European weather radar network. Ecography 2019, 42, 876–886. doi:10.1111/ecog.04003. Nussbaumer R., L. Benoit, G. Mariethoz, F. Liechti, S. Bauer, and B. Schmid, “A Geostatistical Approach to Estimate High Resolution Nocturnal Bird Migration Densities from a Weather Radar Network,” Remote Sens., vol. 11, no. 19, p. 2233, Sep. 2019. doi: 10.3390/rs11192233"
     },
     {
       "id": "10.1093/gji/ggz185",
@@ -2194,7 +2419,7 @@
         "Klaus Holliger"
       ],
       "position": 1,
-      "date": "2019-04-18",
+      "date": "2019-04-20",
       "year": 2019,
       "venue": "Geophysical Journal International",
       "type": "article",
@@ -2225,7 +2450,7 @@
       "url": "https://iris.unil.ch/handle/iris/242751",
       "oaUrl": "https://serval.unil.ch/notice/serval:BIB_F2878A4FBD5C",
       "citations": 0,
-      "abstract": "Around the world, groundwater is vital for humankind, yet threatened by anthropogenic deterioration. Sustainable groundwater management is thus crucial and relies on numerical models for adequately forecasting groundwater conditions. A key step in the construction of such models is to determine hydrogeological parameters that describe the behaviour of the water in the aquifer (i.e. water-bearing rock). In recent years, the increasing application of geophysical techniques to characterize the aquifer has improved this endeavour. However, the integration of geophysical data with hydrogeological parameters remains a challenging task. This is due to fundamental differences in coverage and resolution as well as the complex and non-unique interrelation of the measured parameters. Geostatistics have proven to be a useful framework to integrate these spatial datasets. This thesis takes a broader perspective to address this topic, which can be summarized as: “developing computationally efficient and accurate methodologies for the integration of spatial datasets, which are variable in terms of coverage and resolution, and related through complex, site-dependent and/or non-unique relationship”. The contribution presented in this thesis can be partitioned into three stages. The initial stage is concerned with the first part of the problem statement taking a more general and theoretical geostatistical approach. More specifically, it aims to improve the efficiency and accuracy of Sequential Gaussian Simulation (SGS), which is a widely used geostatistical method employed to generate Gaussian fields. It populates a grid by consecutively visiting each node and sampling a value in a local conditional distribution. In the first project, we look at the impact of the type of simulation path, that is, the strategy defining the order in which the nodes are simulated. It is shown that declustering paths, which maximize the distance between consecutively simulated nodes, present the best reproduction of spatial structure. The second project assesses the computational gain and resulting biases of using a constant path for multiple realizations. Results show that these biases are minimal and easily surpassed by the high computational gains, which in turn allow for increasing the neighbourhood size and thus reducing the overall magnitude of biases. In a second stage, an improved version of Bayesian Sequential Simulation (BSS) is proposed. BSS integrates a known secondary variable in the stochastic simulation of a primary variable. The method is based on SGS with the addition that, for each simulated node, the conditional distribution is combined with a distribution coming from the known value of the collocated secondary variable. Our proposition is to generalize this combination by assigning a log-linear weight to each distribution. A key novelty of this work is to design a weighting scheme that adapts its values along the simulation to account for the variation of dependence between both sources of information. Tests are performed for a hydrogeophysical case study consisting of simulating hydraulic conductivity using surface-based electrical resistivity tomography as the secondary variable. This case study shows that the proposed weighting scheme considerably improves the realizations in terms of reproducing the spatial structure while maintaining a good agreement between primary and secondary variables. In the third and final stage, we develop a methodology capable of downscaling tomographic images resulting from smoothness-constrained inversions of geophysical data. The key idea is to use the resolution matrix, computed during the inversion, to quantify the smoothing of the tomogram through a linear mapping. Using area-to-point kriging, it is then possible to simulate fine-scale realizations of electrical conductivity constrained to the tomogram through the previously computed linear mapping. The method developed is able to provide multiple realizations at a relatively low computational cost. These realizations accurately reproduce the spatial structure and the correspondence to the tomogram. -- Bien que vitales pour l’humanité, les eaux souterraines sont menacées à travers le monde par la détérioration anthropique. Leur gestion durable, cruciale pour préserver la ressource en eau, repose en partie sur des modèles numériques permettant de prévoir l’état de l’eau dans les aquifères, c’est-à-dire des roches contenant les eaux souterraines. Une étape clé dans la construction de tels modèles consiste à déterminer les paramètres hydrogéologiques décrivant le comportement de l’eau dans l’aquifère. Au cours des dernières années, l’appli- cation croissante de techniques géophysiques à la caractérisation des aquifères a permis une meilleure description de leurs paramètres hydrogéologiques. Cependant, l’intégration de telles données reste une tâche difficile à cause (1) des différences de couverture et de résolution entre les types de mesures et (2), de l’interaction complexe et non unique des paramètres en question. Dans ce contexte, la géostatistique fournit un cadre utile permettant l’intégration de ces données spatiales. Cette thèse adopte une perspective plus large, qui peut être résumée comme suit : «développer des méthodologies efficaces et précises pour l’intégration de données spatiales, variables en termes de couverture et de résolution, et liées par des relations complexes non-uniques et dépendant du site d’étude. Les contributions principales de ce travail de thèse peuvent être divisées en trois étapes, brièvement résumées ci-dessous. L’étape initiale concerne la première partie de l’énoncé du problème et adopte une approche géostatistique générale et théorique. Elle consiste à améliorer l’efficacité et la précision d’une méthode géostatistique largement utilisée pour générer des champs gaussiens : la simulation gaussienne séquentielle (SGS). Le but de cet algorithme est de remplir une grille en visitant consécutivement chaque nœud et en échantillonnant une valeur dans une distribution conditionnelle locale. Dans un premier temps, nous examinons l’impact du type de chemin utilisé pour réaliser la simulation, c’est-à-dire la stratégie définissant l’ordre dans lequel les nœuds sont simulés. Nous montrons que les chemins dits de “dégroupement”, c’est-à-dire qui maximisent la distance entre les nœuds simulés consécutivement, conduisent à une meilleure reproduction de la structure spatiale dans les résultats de la simulation. Dans un deuxième temps, nous évaluons le gain en temps de calcul et les biais résultants de l’utilisation d’un chemin constant lors de plusieurs réalisations. Les résultats montrent que les biais résultant sont minimaux et facilement surpassés par un gain considérable en temps de calcul. Ceci permet d’augmenter la taille du voisinage utilisé lors de la simulation, et, au final, de réduire l’ampleur globale des biais dans les différentes réalisations. La seconde étape consiste à développer une version améliorée de la simulation séquentielle bayésienne (SSB). Cette méthode de simulation permet d’intégrer une variable secondaire connue dans la simulation stochastique d’une variable primaire. Elle est fondée sur une simulation SGS à laquelle s’ajoute, pour chaque nœud simulé, l’intégration d’une variable secondaire co-localisée. Pour cela, la distribution conditionnelle issue de la simulation SGS est combinée avec une distribution provenant de la valeur connue de la variable secondaire. Notre proposition consiste à généraliser cette combinaison en attribuant un poids log-linéaire à chaque distribution. La nouveauté essentielle consiste alors à concevoir un schéma de pondération qui adapte la valeur des poids au cours de la simulation pour tenir compte de la variation de dépendance entre les deux sources d’information. Pour évaluer les gains obtenus par cette nouvelle approche, des tests sont effectués à partir d’une étude de cas hydrogéophysique consistant à simuler la conductivité hydraulique en utilisant comme source secondaire la tomographie en surface de résistivité électrique. Cette étude de cas montre que le schéma de pondération proposé améliore considérablement la reproduction de la structure spatiale tout en maintenant en accord les variables primaires et secondaires. Enfin, la troisième étape consiste à développer une méthodologie capable d’augmenter la résolution des images tomographiques résultant d’inversions de données géophysiques soumises à des contraintes de lissage. L’idée clé est d’utiliser la matrice de résolution, calculée lors de l’inversion pour quantifier le lissage du tomogramme à travers un mapping linéaire. En utilisant le krigeage “zone-à-point”, il est alors possible de simuler des réalisations à une échelle fine de la conductivité électrique contraintes au tomogramme par le mapping linéaire précédemment calculé. La méthode développée est capable de fournir plusieurs réalisations à un coût de calcul relativement faible. Ces réalisations reproduisent fidèlement la structure spatiale et la correspondance avec le tomogramme."
+      "abstract": "Around the world, groundwater is vital for humankind, yet threatened by anthropogenic deterioration. Sustainable groundwater management is thus crucial and relies on numerical models for adequately forecasting groundwater conditions. A key step in the construction of such models is to determine hydrogeological parameters that describe the behaviour of the water in the aquifer (i.e. water-bearing rock). In recent years, the increasing application of geophysical techniques to characterize the aquifer has improved this endeavour. However, the integration of geophysical data with hydrogeological parameters remains a challenging task. This is due to fundamental differences in coverage and resolution as well as the complex and non-unique interrelation of the measured parameters. Geostatistics have proven to be a useful framework to integrate these spatial datasets. This thesis takes a broader perspective to address this topic, which can be summarized as: “developing computationally efficient and accurate methodologies for the integration of spatial datasets, which are variable in terms of coverage and resolution, and related through complex, site-dependent and/or non-unique relationship”. The contribution presented in this thesis can be partitioned into three stages. The initial stage is concerned with the first part of the problem statement taking a more general and theoretical geostatistical approach. More specifically, it aims to improve the efficiency and accuracy of Sequential Gaussian Simulation (SGS), which is a widely used geostatistical method employed to generate Gaussian fields. It populates a grid by consecutively visiting each node and sampling a value in a local conditional distribution. In the first project, we look at the impact of the type of simulation path, that is, the strategy defining the order in which the nodes are simulated. It is shown that declustering paths, which maximize the distance between consecutively simulated nodes, present the best reproduction of spatial structure. The second project assesses the computational gain and resulting biases of using a constant path for multiple realizations. Results show that these biases are minimal and easily surpassed by the high computational gains, which in turn allow for increasing the neighbourhood size and thus reducing the overall magnitude of biases. In a second stage, an improved version of Bayesian Sequential Simulation (BSS) is proposed. BSS integrates a known secondary variable in the stochastic simulation of a primary variable. The method is based on SGS with the addition that, for each simulated node, the conditional distribution is combined with a distribution coming from the known value of the collocated secondary variable. Our proposition is to generalize this combination by assigning a log-linear weight to each distribution. A key novelty of this work is to design a weighting scheme that adapts its values along the simulation to account for the variation of dependence between both sources of information. Tests are performed for a hydrogeophysical case study consisting of simulating hydraulic conductivity using surface-based electrical resistivity tomography as the secondary variable. This case study shows that the proposed weighting scheme considerably improves the realizations in terms of reproducing the spatial structure while maintaining a good agreement between primary and secondary variables. In the third and final stage, we develop a methodology capable of downscaling tomographic images resulting from smoothness-constrained inversions of geophysical data. The key idea is to use the resolution matrix, computed during the inversion, to quantify the smoothing of the tomogram through a linear mapping. Using area-to-point kriging, it is then possible to simulate fine-scale realizations of electrical conductivity constrained to the tomogram through the previously computed linear mapping. The method developed is able to provide multiple realizations at a relatively low computational cost. These realizations accurately reproduce the spatial structure and the correspondence to the tomogram. -- Bien que vitales pour l’humanité, les eaux souterraines sont menacées à travers le monde par la détérioration anthropique. Leur gestion durable, cruciale pour préserver la ressource en eau, repose en partie sur des modèles numériques permettant de prévoir l’état de l’eau dans les aquifères, c’est-à-dire des roches contenant les eaux souterraines. Une étape clé dans la construction de tels modèles consiste à déterminer les paramètres hydrogéologiques décrivant le comportement de l’eau dans l’aquifère. Au cours des dernières années, l’application croissante de techniques géophysiques à la caractérisation des aquifères a permis une meilleure description de leurs paramètres hydrogéologiques. Cependant, l’intégration de telles données reste une tâche difficile à cause (1) des différences de couverture et de résolution entre les types de mesures et (2), de l’interaction complexe et non unique des paramètres en question. Dans ce contexte, la géostatistique fournit un cadre utile permettant l’intégration de ces données spatiales. Cette thèse adopte une perspective plus large, qui peut être résumée comme suit : «développer des méthodologies efficaces et précises pour l’intégration de données spatiales, variables en termes de couverture et de résolution, et liées par des relations complexes non-uniques et dépendant du site d’étude. Les contributions principales de ce travail de thèse peuvent être divisées en trois étapes, brièvement résumées ci-dessous. L’étape initiale concerne la première partie de l’énoncé du problème et adopte une approche géostatistique générale et théorique. Elle consiste à améliorer l’efficacité et la précision d’une méthode géostatistique largement utilisée pour générer des champs gaussiens : la simulation gaussienne séquentielle (SGS). Le but de cet algorithme est de remplir une grille en visitant consécutivement chaque nœud et en échantillonnant une valeur dans une distribution conditionnelle locale. Dans un premier temps, nous examinons l’impact du type de chemin utilisé pour réaliser la simulation, c’est-à-dire la stratégie définissant l’ordre dans lequel les nœuds sont simulés. Nous montrons que les chemins dits de “dégroupement”, c’est-à-dire qui maximisent la distance entre les nœuds simulés consécutivement, conduisent à une meilleure reproduction de la structure spatiale dans les résultats de la simulation. Dans un deuxième temps, nous évaluons le gain en temps de calcul et les biais résultants de l’utilisation d’un chemin constant lors de plusieurs réalisations. Les résultats montrent que les biais résultant sont minimaux et facilement surpassés par un gain considérable en temps de calcul. Ceci permet d’augmenter la taille du voisinage utilisé lors de la simulation, et, au final, de réduire l’ampleur globale des biais dans les différentes réalisations. La seconde étape consiste à développer une version améliorée de la simulation séquentielle bayésienne (SSB). Cette méthode de simulation permet d’intégrer une variable secondaire connue dans la simulation stochastique d’une variable primaire. Elle est fondée sur une simulation SGS à laquelle s’ajoute, pour chaque nœud simulé, l’intégration d’une variable secondaire co-localisée. Pour cela, la distribution conditionnelle issue de la simulation SGS est combinée avec une distribution provenant de la valeur connue de la variable secondaire. Notre proposition consiste à généraliser cette combinaison en attribuant un poids log-linéaire à chaque distribution. La nouveauté essentielle consiste alors à concevoir un schéma de pondération qui adapte la valeur des poids au cours de la simulation pour tenir compte de la variation de dépendance entre les deux sources d’information. Pour évaluer les gains obtenus par cette nouvelle approche, des tests sont effectués à partir d’une étude de cas hydrogéophysique consistant à simuler la conductivité hydraulique en utilisant comme source secondaire la tomographie en surface de résistivité électrique. Cette étude de cas montre que le schéma de pondération proposé améliore considérablement la reproduction de la structure spatiale tout en maintenant en accord les variables primaires et secondaires. Enfin, la troisième étape consiste à développer une méthodologie capable d’augmenter la résolution des images tomographiques résultant d’inversions de données géophysiques soumises à des contraintes de lissage. L’idée clé est d’utiliser la matrice de résolution, calculée lors de l’inversion pour quantifier le lissage du tomogramme à travers un mapping linéaire. En utilisant le krigeage “zone-à-point”, il est alors possible de simuler des réalisations à une échelle fine de la conductivité électrique contraintes au tomogramme par le mapping linéaire précédemment calculé. La méthode développée est capable de fournir plusieurs réalisations à un coût de calcul relativement faible. Ces réalisations reproduisent fidèlement la structure spatiale et la correspondance avec le tomogramme."
     },
     {
       "id": "10.1016/j.cageo.2017.12.006",
@@ -2249,7 +2474,7 @@
       "openAccess": true,
       "url": "https://doi.org/10.1016/j.cageo.2017.12.006",
       "oaUrl": "https://www.sciencedirect.com/science/article/am/pii/S0098300417304685",
-      "citations": 32,
+      "citations": 36,
       "abstract": null
     },
     {
@@ -2297,7 +2522,7 @@
       "openAccess": false,
       "url": "https://doi.org/10.1007/s11004-017-9699-5",
       "oaUrl": null,
-      "citations": 45,
+      "citations": 49,
       "abstract": null
     },
     {

@@ -1,0 +1,71 @@
+{
+  "id": "geolocator-data-2026",
+  "doi": "10.1038/s41597-026-08873-x",
+  "status": "edited",
+  "date": "2026-11-21",
+  "sources": [
+    {
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/rafnuss.bsky.social/post/3n2sgxcwtn22g",
+      "date": "2026-11-21"
+    }
+  ],
+  "links": [
+    {
+      "label": "GeoLocator Explorer",
+      "url": "https://geopressure.org/GeoLocatorExplorer/"
+    }
+  ],
+  "blocks": [
+    {
+      "text": "It's an honour to lead this new data paper, which brings together the migration tracks of small birds collected by research teams all around the world",
+      "media": [
+        {
+          "type": "video",
+          "src": "/research/stories/geolocator-data-2026/bsky-01.mp4",
+          "poster": "/research/stories/geolocator-data-2026/bsky-01.jpg",
+          "alt": "Animated world map of geolocator tracks of small birds accumulating from 2016 to 2026, with counts of tracks, species, data packages and contributors",
+          "width": 1280,
+          "height": 720
+        }
+      ],
+      "date": "2026-11-21",
+      "url": "https://bsky.app/profile/rafnuss.bsky.social/post/3n2sgxcwtn22g"
+    },
+    {
+      "text": "In it, we present a complete workflow, from analysis to a shared data standard, that helps researchers reconstruct the journeys of their birds in a way that makes it easy to combine data from many projects.",
+      "media": [
+        {
+          "type": "image",
+          "src": "/research/stories/geolocator-data-2026/bsky-02.jpg",
+          "alt": "The four-step workflow: project-level analysis with GeoPressureR, GeoLocator Data Packages, curation in the Zenodo community, and the Master data package",
+          "width": 1518,
+          "height": 1742
+        }
+      ],
+      "date": "2026-11-21",
+      "url": "https://bsky.app/profile/rafnuss.bsky.social/post/3n2sgxd2lqs2g"
+    },
+    {
+      "text": "I'm excited to see how this will help us understand migration, support the conservation of these birds, and share their journeys with everyone.\nSo I built a website: pick a bird and follow it across its journey with the \"bird view\" 👉 [geopressure.org/GeoLocatorEx...](https://geopressure.org/GeoLocatorExplorer/)",
+      "media": [
+        {
+          "type": "video",
+          "src": "/research/stories/geolocator-data-2026/bsky-03.mp4",
+          "poster": "/research/stories/geolocator-data-2026/bsky-03.jpg",
+          "alt": "Screen recording of GeoLocator Explorer following a Northern Wheatear from the Alps to West Africa, with its flight altitude profile",
+          "width": 1280,
+          "height": 720
+        }
+      ],
+      "date": "2026-11-21",
+      "url": "https://bsky.app/profile/rafnuss.bsky.social/post/3n2sgxetjzc2g"
+    },
+    {
+      "text": "Huge thanks to all co-authors and data contributors 🙏",
+      "media": [],
+      "date": "2026-11-21",
+      "url": "https://bsky.app/profile/rafnuss.bsky.social/post/3n2sgxetnwc2g"
+    }
+  ]
+}

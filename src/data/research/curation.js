@@ -8,9 +8,11 @@ export const featured = [
   "10.1111/2041-210x.14043",
   "10.1098/rsif.2021.0194",
   "10.1038/s41893-026-01853-4",
-  "10.1016/j.cub.2026.06.030",
   "10.1111/ddi.13935",
   "10.1111/2041-210x.70355",
+  "10.1038/s41597-026-08873-x",
+  "10.3390/rs11192233",
+  "10.1007/s11004-017-9699-5",
 ];
 
 /**
@@ -147,7 +149,7 @@ export const logos = [
     imageAlt: "Kenya Bird Trends logo: a Grey Crowned Crane",
   },
   {
-    ids: ["10.5281/zenodo.19497390"],
+    ids: ["10.5281/zenodo.19497390", "10.5281/zenodo.19217142"],
     image: "/research/images/logos/geomagr.png",
     imageAlt: "GeoMagR logo",
   },
@@ -168,7 +170,7 @@ export const merged = {
   "10.5281/zenodo.21208267": { into: "10.32942/x2qq3h", label: "Data & code" },
   "10.15468/pyzdwt": { into: "10.32942/x2qq3h", label: "GBIF data" },
   // Dakatcha initial checklists (2022): birds and mammals
-  "10.15468/p4wacc": { into: "10.15468/27kzbg", label: "Mammal checklist" },
+  "10.48580/d4wc": { into: "10.15468/27kzbg", label: "Mammal checklist" },
   // Wind energy: the World Biodiversity Forum abstract of the paper
   "10.5194/wbf2026-992": { into: "10.1038/s41893-026-01853-4", label: "WBF 2026 abstract" },
   // Geolocator papers and their GeoLocator Data Package (and code archive)
@@ -183,6 +185,10 @@ export const merged = {
   "10.5281/zenodo.3610184": { into: "10.1098/rsif.2021.0194", label: "Radar profiles 2018" },
   "10.5281/zenodo.3243465": { into: "10.3390/rs11192233", label: "Density maps" },
   "10.5281/zenodo.3243396": { into: "10.3390/rs11192233", label: "Radar profiles" },
+  // GeoLocator DP data paper and the Master GeoLocator Data Package it describes
+  "10.5281/zenodo.18187092": { into: "10.1038/s41597-026-08873-x", label: "Master data package" },
+  // Starling wind-selectivity preprint and its supplementary material
+  "10.5281/zenodo.24538320": { into: "10.64898/2026.11.26.769459", label: "Supplementary material" },
   // PhD thesis and its public defence
   "rg-329481813": { into: "10.13140/rg.2.2.11913.80481", label: "Defence slides" },
 };
@@ -205,6 +211,26 @@ export const hiddenTitles = [/^Catalogue of Life$/i];
  * "Data and code for: <paper>" are linked to their paper automatically.
  */
 export const overrides = {
+  "10.1038/s41597-026-08873-x": {
+    type: "article", // OpenAlex lists it as "other"
+    oaUrl: null, // OpenAlex gives the reference-list PDF; the DOI opens the open-access article
+    story: "geolocator-data-2026",
+    topics: ["geolocation"],
+    image: "/research/images/geolocator-data-tracks.jpg",
+    imageAlt: "Geolocator tracks of small birds between Europe, Asia and Africa, from the animation of the Master data package",
+    links: [
+      { label: "GeoLocator DP", url: "https://geopressure.org/GeoLocator-DP/", icon: "fa-solid fa-book" },
+    ],
+  },
+  "10.5281/zenodo.24731944": {
+    // Slides of the IOC 2026 talk, deposited on Zenodo
+    type: "talk",
+    venue: "XXIX International Ornithological Congress (IOC 2026), Mérida, Mexico",
+    topics: ["geolocation"],
+    image: "/research/stories/geolocator-data-2026/bsky-02.jpg",
+    imageAlt: "The four-step workflow from GeoPressureR analysis to GeoLocator Data Packages and the Master data package",
+  },
+  "10.64898/2026.11.26.769459": { topics: ["geolocation"] },
   // `story` sets the id of the paper's story, used in links such as /research/#woodland-kingfisher-2025.
   "10.1098/rspb.2024.2633": {
     story: "woodland-kingfisher-2025",
@@ -453,7 +479,7 @@ export const overrides = {
     links: [{ label: "Website", url: "https://a-rocha-kenya.github.io/Birds-of-Kenya/", icon: "fa-solid fa-globe" }],
   },
   "10.5281/zenodo.21863370": {
-    title: "Birds of Kenya: digital checklist, v2019.3",
+    title: "Birds of Kenya: digital checklist, v2026.0",
     links: [{ label: "Website", url: "https://a-rocha-kenya.github.io/Birds-of-Kenya/", icon: "fa-solid fa-globe" }],
   },
   "10.15468/pyzdwt": {
@@ -466,7 +492,7 @@ export const overrides = {
     imageAlt: "Sokoke Pipit foraging on the forest floor",
     imageCredit: "Photo: Steve Garvie, CC BY-SA 2.0, via Wikimedia Commons",
   },
-  "10.15468/p4wacc": {
+  "10.48580/d4wc": {
     image: "/research/images/suni.jpg",
     imageAlt: "Suni, a small forest antelope, in leaf litter",
     imageCredit: "Photo: Thibaud Aronson, CC BY-SA 4.0, via Wikimedia Commons",
@@ -526,6 +552,7 @@ export const code = {
   "10.5751/jfo-00113-930208": "https://github.com/A-Rocha-Kenya/MaximizingRecapture",
   "10.5281/zenodo.21944194": "https://github.com/GeoPressure/GeoPathSampleR",
   "10.5281/zenodo.18187092": "https://github.com/GeoPressure/GeoLocatorMaster",
+  "10.5281/zenodo.19217142": "https://github.com/GeoPressure/GeoMagR",
   "10.5281/zenodo.17779416": "https://github.com/Rafnuss/SnowBunting",
   "10.5281/zenodo.21209234": "https://github.com/Rafnuss/WhiteChestedAlethe",
   "10.5281/zenodo.16804931": "https://github.com/Rafnuss/MK-RCRC",

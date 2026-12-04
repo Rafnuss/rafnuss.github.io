@@ -275,6 +275,10 @@ export function saveStory(story) {
       }
       return "kept";
     }
+    // Re-import from the same platform: keep the sources another importer added (e.g. the X
+    // thread of a story first imported from Bluesky).
+    const fresh = new Set(story.sources.map((s) => s.url));
+    story.sources.push(...existing.sources.filter((s) => !fresh.has(s.url)));
   }
   writeJson(file, story);
   return existing ? "updated" : "created";

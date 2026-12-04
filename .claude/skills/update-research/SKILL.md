@@ -19,6 +19,23 @@ push unless he says so.
 | `public/research/stories/<story-id>/` | Story images and videos | Written by the importers |
 | `public/research/images/` | Thumbnails added by hand (`overrides[id].image`) | Yes |
 | `src/data/research/index.js` | Merges all of the above for the page | Only to change behaviour |
+| `src/components/research/PublicationList.vue` | The list, its filters and `#<story-id>` links | Only to change behaviour |
+| `scripts/research/` | Fetcher and importers (`npm run research:*`) | Only to fix them |
+
+The list is on `/research/` (`research/index.html` → `src/pages/ResearchPage.vue`).
+
+## New paper: the short path
+
+When Raphaël says "I have a new paper":
+
+1. Step 1 (refresh), and copy the old `publications.json` to the scratchpad first so you can diff
+   it by id (`git diff` of a 3,000-line JSON is hard to read).
+2. Step 2 for the paper **and** for everything else that came in with the refresh (its preprint,
+   supplement, data package, talk slides, new releases, moved ids).
+3. Set `overrides[id].story` **before** importing, so the story gets its short id at once (the
+   importer otherwise names it after the title, e.g. `standardised-multi-sensor-geolocator-data-2026`).
+4. Step 3 (`npm run research:bluesky`, and X if he posted there), then edit the story.
+5. Step 4 (build and check), then report with the open ❓ questions (usually: highlight it?).
 
 A **work id** is the lower-case DOI (`10.1111/2041-210x.14043`), or the OpenAlex id (`W3187238908`)
 for the few works without a DOI. Look ids up in `publications.json`.
@@ -33,6 +50,18 @@ Then diff `publications.json` (`git diff --stat` and list the works whose `id` i
 new works, removed works, and works whose title or venue changed. For every new work, go through
 the checklist in step 2. Citation counts and open-access links update on their own.
 
+Look for these too:
+
+- **Moved ids.** A "removed" work and a "new" one with the same title are the same record under a
+  new DOI (e.g. a Dakatcha checklist that moved from GBIF `10.15468/…` to Catalogue of Life
+  `10.48580/…`). Move its keys in `curation.js` (`merged`, `overrides`, `code`, `logos`…) to the new id.
+- **Changed titles.** A new release of a concept DOI changes its title (`v2019.3` → `v2026.0`):
+  update any `overrides[id].title` that names a version.
+- **Talks reaching ORCID.** A ResearchGate talk that is already in `talks.js` can show up in
+  `publications.json` with the same id: `index.js` drops it there, so `talks.js` wins. Nothing to do.
+- **Talk slides on Zenodo** come in as `preprint` or `other`: set `overrides[id].type = "talk"` and
+  the `venue` (meeting, place). They stay on their own row.
+
 ## 2. Checklist for each new or changed work
 
 Decide each item; ask Raphaël when it is a matter of taste (marked ❓).
@@ -44,6 +73,10 @@ Decide each item; ask Raphaël when it is a matter of taste (marked ❓).
    conference, other) and `venue`. Fix in `overrides[id]` (`type`, `venue`, `title`).
    A preprint of a published paper is linked automatically when titles are close; if not, it shows
    as its own entry: hide it and add a `Preprint` link to the paper instead.
+   OpenAlex often types journal data papers as `other` (e.g. *Scientific Data*): set `type: "article"`.
+   Check that the "Full text" link (`oaUrl`) opens the paper: OpenAlex sometimes gives a reference-list
+   PDF (`…_reference.pdf`); set `overrides[id].oaUrl = null` when the DOI already opens the open article.
+   A "Supplementary material for <paper>" deposit goes into `merged` (item 7).
 3. **Topics.** Guessed from the title by the `topics` patterns. Check the guess; set
    `overrides[id].topics = [...]` when it is wrong or empty, or widen a topic `pattern` when a whole
    family of titles is missed. A new topic needs `id`, `label`, a Font Awesome `icon` and `pattern`.
@@ -116,9 +149,19 @@ npm run research:x -- <path to X archive zip or folder> [--dry-run]
   does not, add the post URL to `storyLinks` (`https://x.com/rafnuss/status/<id>` or
   `https://bsky.app/profile/rafnuss.bsky.social/post/<id>`) → work id, and re-run.
 - Re-running is safe: stories marked `"status": "edited"` are never overwritten, and a second
-  platform's thread only adds a source.
+  platform's thread only adds a source. Stories still `"imported"` are rewritten from scratch
+  (sources from the other platform are kept) and their media re-encoded: after an import,
+  `git checkout --` the files of stories you did not mean to touch, so the diff holds only the new one.
 - After an import, read each new story JSON: fix leftover thread markers, mentions or broken
   sentences, add `alt` text to `media[]` (describe the figure), then set `"status": "edited"`.
+  Drop posts that are only lists of @-mentions (thanks to co-authors) and keep one thanks line.
+  Fix the label of `links[]` taken from a URL (`GeoLocatorExplorer` → `GeoLocator Explorer`).
+- To rename a story that is not published yet: set `overrides[id].story`, rename
+  `stories/<old>.json` and `public/research/stories/<old>/`, and replace `<old>` inside the JSON.
+- The story's first figure is the row thumbnail, and a video poster is cropped to fit it. If the
+  crop cuts through text (e.g. a title in the frame), crop the useful part yourself
+  (`ffmpeg -i poster.jpg -vf "crop=w:h:x:y" -map_metadata -1 -q:v 3 public/research/images/<slug>.jpg`)
+  and set it as `overrides[id].image`.
 - Videos and images are resized with `ffmpeg`; check `public/research/stories/` stays small
   (a few MB per story). Video posters are taken a third of the way in; look at them and re-take
   one (`writePoster` in `scripts/research/lib.mjs`, or `ffmpeg -ss <s>`) when it is blank.
@@ -155,6 +198,8 @@ their first post in `storyLinks`.
 npm run build
 ```
 
-Then open `/research/` (dev server: `.claude/launch.json`, config `site-dev`) and check:
-the new works appear with the right type, topics, thumbnail and links; highlighted rows have their star; each new story opens from its row and from `/research/#<story-id>`. Report what you
+Then open `/research/` (dev server: `.claude/launch.json`, config `site-dev`) and check.
+The list opens on **Papers** with **Lead author** ticked: choose **All** and untick **Lead author**
+before counting rows, or co-authored works, data and talks will look missing. Check that each new
+work shows once (no duplicate from a talk or a merged record), that the new works appear with the right type, topics, thumbnail and links; highlighted rows have their star; each new story opens from its row and from `/research/#<story-id>`. Report what you
 changed, what you skipped and every ❓ question that is still open.
