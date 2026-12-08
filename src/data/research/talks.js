@@ -1,24 +1,29 @@
 // Talks and posters, added by hand: they are not in ORCID or OpenAlex. Most come from my
 // ResearchGate profile (Presentation and Poster items), some with a recording on YouTube.
-// `doi` is the ResearchGate DOI of the slides when there is one, else `slides` links the record.
+// `slides` links the ResearchGate record (the Slides/Poster button); `doi` is its ResearchGate DOI,
+// shown as a second button.
 // `image` is the thumbnail: the video's title frame, or a figure from the matching paper.
 
 export const talks = [
   {
     id: "10.13140/rg.2.2.30742.10568",
     doi: "10.13140/rg.2.2.30742.10568",
+    slides: "https://www.researchgate.net/publication/418102617",
     type: "talk",
     title: "4D reconstruction of bird density",
     authors: ["Raphaël Nussbaumer", "Adriaan M. Dokter"],
     date: "2026-06",
     venue: "5th International Radar Aeroecology Conference (IRAC 2026)",
     topics: ["radar"],
+    // Recording of the whole session "Methodological advances"; the talk opens it (0:00).
+    video: "https://www.youtube.com/watch?v=I6QnTu2rmKo",
     image: "/research/images/bmm-4d-density.jpg",
     imageAlt: "Map of bird density and flight directions over western Europe from the weather-radar network",
   },
   {
     id: "10.13140/rg.2.2.16062.04160",
     doi: "10.13140/rg.2.2.16062.04160",
+    slides: "https://www.researchgate.net/publication/418101916",
     type: "poster",
     title: "Historical bird atlas and recent citizen science data reveal long-term changes of Kenyan birds",
     authors: [
@@ -45,6 +50,7 @@ export const talks = [
   {
     id: "10.13140/rg.2.2.14384.32001",
     doi: "10.13140/rg.2.2.14384.32001",
+    slides: "https://www.researchgate.net/publication/418097753",
     type: "poster",
     title: "Predicting counts of raptor migration",
     authors: ["Raphaël Nussbaumer", "Amédée Roy"],
@@ -60,6 +66,7 @@ export const talks = [
     // Slides on ResearchGate as "Kenya Bird Atlas Comparison" (December 2024).
     id: "10.13140/rg.2.2.13964.88962",
     doi: "10.13140/rg.2.2.13964.88962",
+    slides: "https://www.researchgate.net/publication/418102322",
     type: "talk",
     title: "Tracking range shifts in Kenyan birds: from historical atlas to modern citizen science",
     authors: ["Raphaël Nussbaumer"],
@@ -73,6 +80,7 @@ export const talks = [
   {
     id: "10.13140/rg.2.2.36144.53767",
     doi: "10.13140/rg.2.2.36144.53767",
+    slides: "https://www.researchgate.net/publication/373606313",
     type: "talk",
     title: "GeoPressureR: Introduction and case studies",
     authors: ["Raphaël Nussbaumer"],
@@ -85,6 +93,7 @@ export const talks = [
   {
     id: "10.13140/rg.2.2.24563.20004",
     doi: "10.13140/rg.2.2.24563.20004",
+    slides: "https://www.researchgate.net/publication/365760447",
     type: "talk",
     title:
       "Evolution in species distribution in Kenya – a comparison of the Kenya Bird Atlas (1970-1984) and recent citizen science data (2000-2020)",
@@ -98,6 +107,7 @@ export const talks = [
   {
     id: "10.13140/rg.2.2.28757.50408",
     doi: "10.13140/rg.2.2.28757.50408",
+    slides: "https://www.researchgate.net/publication/365760441",
     type: "talk",
     title: "The potential of multi-sensor geolocators to study short-distance Afrotropical migrants",
     authors: ["Raphaël Nussbaumer", "Colin Jackson", "Lennox Kirao", "Félix Liechti"],
@@ -110,6 +120,7 @@ export const talks = [
   {
     id: "10.13140/rg.2.2.29265.61285",
     doi: "10.13140/rg.2.2.29265.61285",
+    slides: "https://www.researchgate.net/publication/363036287",
     type: "talk",
     title:
       "Aerial and terrestrial biomass flows of migratory birds across the US estimated from weather radar and citizen science data",
@@ -124,6 +135,7 @@ export const talks = [
   {
     id: "10.13140/rg.2.2.19199.28322",
     doi: "10.13140/rg.2.2.19199.28322",
+    slides: "https://www.researchgate.net/publication/363036170",
     type: "talk",
     title: "Leveraging light, pressure, activity, and wind data to improve geolocator positioning",
     authors: ["Raphaël Nussbaumer", "Mathieu Gravey", "Martins Briedis", "Félix Liechti"],
@@ -137,6 +149,7 @@ export const talks = [
   {
     id: "10.13140/rg.2.2.13199.71843",
     doi: "10.13140/rg.2.2.13199.71843",
+    slides: "https://www.researchgate.net/publication/356506897",
     type: "talk",
     title: "Improving the spatial accuracy of multi-sensor geolocators' position using atmospheric surface pressure",
     authors: ["Raphaël Nussbaumer", "Mathieu Gravey", "Félix Liechti"],
@@ -150,6 +163,7 @@ export const talks = [
   {
     id: "10.13140/rg.2.2.11249.53605",
     doi: "10.13140/rg.2.2.11249.53605",
+    slides: "https://www.researchgate.net/publication/332028742",
     type: "talk",
     title: "Space-time interpolation of nocturnal bird migration",
     authors: ["Raphaël Nussbaumer", "Lionel Benoît", "Grégoire Mariethoz", "Félix Liechti", "Baptiste Schmid"],
@@ -175,6 +189,7 @@ export const talks = [
   {
     id: "10.13140/rg.2.2.31712.12801",
     doi: "10.13140/rg.2.2.31712.12801",
+    slides: "https://www.researchgate.net/publication/326246600",
     type: "talk",
     title: "Simulation of fine-scale electrical conductivity fields using tomograms and area-to-point kriging",
     authors: ["Raphaël Nussbaumer", "Grégoire Mariethoz", "Niklas Linde", "Klaus Holliger"],
@@ -187,6 +202,7 @@ export const talks = [
   {
     id: "10.13140/rg.2.2.18290.35521",
     doi: "10.13140/rg.2.2.18290.35521",
+    slides: "https://www.researchgate.net/publication/318859530",
     type: "talk",
     title: "Constant path in SGS: Consequences and benefits",
     authors: ["Raphaël Nussbaumer", "Grégoire Mariethoz", "Klaus Holliger", "Erwan Gloaguen"],
@@ -199,6 +215,7 @@ export const talks = [
   {
     id: "10.13140/rg.2.2.25001.24165",
     doi: "10.13140/rg.2.2.25001.24165",
+    slides: "https://www.researchgate.net/publication/318859366",
     type: "talk",
     title: "Improving Bayesian Sequential Simulation with an adaptative log-linear pooling",
     authors: ["Raphaël Nussbaumer", "Grégoire Mariethoz", "Erwan Gloaguen", "Klaus Holliger"],
@@ -211,6 +228,7 @@ export const talks = [
   {
     id: "10.13140/rg.2.2.28356.68486",
     doi: "10.13140/rg.2.2.28356.68486",
+    slides: "https://www.researchgate.net/publication/318858970",
     type: "talk",
     title: "Sequential simulation path biases and how to live with them?",
     authors: ["Raphaël Nussbaumer", "Erwan Gloaguen", "Grégoire Mariethoz", "Klaus Holliger"],

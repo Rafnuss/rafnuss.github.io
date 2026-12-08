@@ -54,6 +54,8 @@ const projectsOf = (work) =>
 const talkWorks = talks.map((talk) => {
   const links = [...(talk.links ?? [])];
   if (talk.video) links.push({ label: "Video", url: talk.video, icon: "fa-brands fa-youtube" });
+  // The record with the slides is the main button; the DOI comes second.
+  if (talk.slides && talk.doi) links.push({ label: "DOI", url: `https://doi.org/${talk.doi}`, icon: "ai ai-doi" });
   return {
     doi: null,
     openAccess: false,
@@ -61,10 +63,11 @@ const talkWorks = talks.map((talk) => {
     position: talk.authors.indexOf("Raphaël Nussbaumer") + 1,
     year: Number(talk.date.slice(0, 4)),
     url: talk.slides ?? null,
-    // The DOI (or the record) on ResearchGate is where the slides are.
+    // The ResearchGate record (or its DOI) is where the slides are.
     linkLabel: talk.type !== "poster" ? "Slides" : talk.doi ? "Poster" : "Abstract",
     linkIcon: talk.type === "poster" ? "fa-regular fa-file-lines" : "fa-solid fa-person-chalkboard",
     ...talk,
+    doi: talk.slides ? null : (talk.doi ?? null),
     links,
     // The title opens the recording when there is one.
     mainUrl: talk.video,
@@ -77,7 +80,6 @@ function buildWorks() {
   const all = [...data.works.filter((work) => !talkIds.has(work.id)), ...talkWorks]
     .filter((work) => !isHidden(work))
     .sort((a, b) => (b.date ?? "").localeCompare(a.date ?? ""));
-  const preprintOf = new Map(all.filter((w) => w.preprintOf).map((w) => [w.preprintOf, w]));
   const byTitle = new Map(all.filter((w) => w.type === "article").map((w) => [normalTitle(w.title), w]));
   const paperOf = new Map();
   for (const work of all) {
@@ -87,6 +89,7 @@ function buildWorks() {
   }
 
   const works = all
+    // A preprint of a published paper is never shown, not even as a link on the paper.
     .filter((work) => !work.preprintOf)
     .map((raw) => {
       const extra = overrides[raw.id] ?? {};
@@ -95,10 +98,6 @@ function buildWorks() {
       const links = [...(raw.links ?? []), ...(extra.links ?? [])];
       const repo = typeof code[work.id] === "string" ? { url: code[work.id] } : code[work.id];
       if (repo) links.push({ label: repo.label ?? "Code", url: repo.url, icon: "fa-brands fa-github" });
-      const preprint = preprintOf.get(work.id);
-      if (preprint) {
-        links.push({ label: "Preprint", url: `https://doi.org/${preprint.doi}`, icon: "fa-regular fa-file-lines" });
-      }
       for (const link of story?.links ?? []) {
         if (!links.some((l) => l.url.replace(/\/$/, "") === link.url.replace(/\/$/, ""))) links.push(link);
       }

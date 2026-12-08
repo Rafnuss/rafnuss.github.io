@@ -71,8 +71,10 @@ Decide each item; ask Raphaël when it is a matter of taste (marked ❓).
    (or a pattern to `hiddenTitles` for recurring releases). ❓ when unsure.
 2. **Type and venue.** Check `type` (article, preprint, chapter, dataset, software, thesis,
    conference, other) and `venue`. Fix in `overrides[id]` (`type`, `venue`, `title`).
-   A preprint of a published paper is linked automatically when titles are close; if not, it shows
-   as its own entry: hide it and add a `Preprint` link to the paper instead.
+   **No preprint once published.** A preprint of a published paper is never shown, neither as a row
+   nor as a `Preprint` link on the paper. The fetcher drops it when titles are close (`preprintOf`);
+   if it still shows as its own entry, add its id to `hidden`. List a preprint only while the paper
+   is unpublished.
    OpenAlex often types journal data papers as `other` (e.g. *Scientific Data*): set `type: "article"`.
    Check that the "Full text" link (`oaUrl`) opens the paper: OpenAlex sometimes gives a reference-list
    PDF (`…_reference.pdf`); set `overrides[id].oaUrl = null` when the DOI already opens the open article.
@@ -120,7 +122,8 @@ Decide each item; ask Raphaël when it is a matter of taste (marked ❓).
 9. **Links.** `overrides[id].links = [{ label, url, icon }]` for a package, manual, website, video,
    data. Use Font Awesome classes: `fa-brands fa-github`, `fa-solid fa-book`, `fa-solid fa-globe`,
    `fa-brands fa-youtube`, `fa-solid fa-database`. Not needed for: the DOI, the open-access PDF,
-   a Zenodo "Data and code for: <title>" deposit (linked automatically) and the preprint.
+   a Zenodo "Data and code for: <title>" deposit (linked automatically). Never add a
+   `Preprint` link to a published paper.
 10. **Story id.** Give papers that have (or will have) a story a readable id:
    `overrides[id].story = "<short-slug>-<year>"`. It is the address of the paper on the page
    (`/research/#<story-id>`), so never change it once published.

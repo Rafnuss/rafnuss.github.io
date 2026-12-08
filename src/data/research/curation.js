@@ -226,6 +226,8 @@ export const overrides = {
   "10.5281/zenodo.24731944": {
     // Slides of the IOC 2026 talk, deposited on Zenodo
     type: "talk",
+    linkLabel: "Slides",
+    linkIcon: "fa-solid fa-person-chalkboard",
     venue: "XXIX International Ornithological Congress (IOC 2026), Mérida, Mexico",
     topics: ["geolocation"],
     image: "/research/stories/geolocator-data-2026/bsky-02.jpg",
